@@ -1,0 +1,58 @@
+
+SALES DATA ANALYSIS REPORT
+==========================
+
+OVERALL BUSINESS METRICS
+------------------------
+Total Sales: 50120.52
+Total Orders: 1200
+Average Order Value: 41.77
+Total Quantity Sold: 3064
+
+TOP 10 PRODUCTS BY REVENUE
+--------------------------
+       Product    Sales
+      Backpack 10586.74
+     Desk Lamp  9292.64
+      Keyboard  8820.23
+Wireless Mouse  5887.44
+   Phone Stand  3990.30
+  Water Bottle  3869.67
+    Coffee Mug  2558.05
+   Usb-C Cable  2214.93
+       Pen Set  1671.40
+      Notebook   989.65
+
+SALES BY CATEGORY
+-----------------
+      Category    Sales
+   Electronics 17068.64
+Home & Kitchen 15770.76
+   Accessories 14590.24
+    Stationery  2690.88
+
+SALES BY REGION
+---------------
+ Region    Sales
+   East 11693.00
+  South 10375.63
+Central  9684.00
+  North  9402.73
+   West  8678.39
+Unknown   286.77
+
+MONTHLY SALES
+-------------
+  Month   Sales
+2025-01 3834.86
+2025-02 3265.10
+2025-03 4328.08
+2025-04 3734.66
+2025-05 3961.64
+2025-06 3925.87
+2025-07 4210.32
+2025-08 4055.69
+2025-09 4617.78
+2025-10 5590.39
+2025-11 3810.94
+2025-12 4785.19

@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Customer_ID,Product_ID,Product,Category,Region,Sales_Channel,Quantity,Unit_Price,Discount,Payment_Status,Sales
+ORD00001,2025-03-13,C0189,P007,Notebook,Stationery,Central,Wholesale,4,3.5,0.0,Paid,14.0
+ORD00002,2025-05-30,C0053,P008,Pen Set,Stationery,South,Retail,2,5.99,0.0,Paid,11.98
+ORD00003,2025-01-22,C0236,P005,Coffee Mug,Home & Kitchen,North,Online,3,9.5,0.05,Paid,27.08
+ORD00004,2025-09-28,C0190,P010,Phone Stand,Accessories,East,Wholesale,1,12.0,0.1,Paid,10.8
+ORD00005,2025-11-25,C0167,P003,Usb-C Cable,Electronics,South,Online,4,9.89,0.1,Paid,35.6
+ORD00006,2025-12-06,C0092,P010,Phone Stand,Accessories,West,Wholesale,2,13.2,0.1,Paid,23.76
+ORD00007,2025-02-19,C0104,P003,Usb-C Cable,Electronics,West,Retail,5,8.99,0.0,Paid,44.95
+ORD00008,2025-07-21,C0190,P002,Keyboard,Electronics,West,Retail,4,29.99,0.1,Paid,107.96
+ORD00009,2025-12-04,Unknown,P008,Pen Set,Stationery,Central,Retail,4,6.59,0.0,Paid,26.36
+ORD00010,2025-03-06,C0089,P009,Backpack,Accessories,North,Online,2,42.9,0.1,Paid,77.22
+ORD00011,2025-10-16,C0123,P003,Usb-C Cable,Electronics,Central,Retail,3,8.99,0.0,Paid,26.97
+ORD00012,2025-02-02,C0048,P007,Notebook,Stationery,Central,Wholesale,4,3.5,0.1,Paid,12.6
+ORD00013,2025-05-11,C0001,P003,Usb-C Cable,Electronics,Central,Retail,2,9.89,0.05,Paid,18.79
+ORD00014,2025-06-28,C0063,P010,Phone Stand,Accessories,North,Online,1,13.2,0.1,Pending,11.88
+ORD00015,2025-01-29,C0036,P007,Notebook,Stationery,Central,Wholesale,3,3.5,0.05,Paid,9.98
+ORD00016,2025-05-14,C0028,P002,Keyboard,Electronics,West,Retail,3,26.99,0.05,Paid,76.92
+ORD00017,2025-10-10,C0190,P007,Notebook,Stationery,North,Online,5,3.15,0.0,Paid,15.75
+ORD00018,2025-11-14,C0165,P006,Desk Lamp,Home & Kitchen,North,Wholesale,2,28.8,0.0,Paid,57.6
+ORD00019,2025-06-29,C0113,P006,Desk Lamp,Home & Kitchen,North,Retail,1,28.8,0.1,Paid,25.92
+ORD00020,2025-04-11,C0113,P007,Notebook,Stationery,North,Wholesale,2,3.15,0.0,Returned,6.3
+ORD00021,2025-05-06,C0130,P006,Desk Lamp,Home & Kitchen,Central,Retail,1,28.8,0.1,Paid,25.92
+ORD00022,2025-04-08,C0198,P008,Pen Set,Stationery,East,Wholesale,1,6.59,0.0,Paid,6.59
+ORD00023,2025-05-28,C0187,P006,Desk Lamp,Home & Kitchen,West,Wholesale,3,32.0,0.0,Paid,96.0
+ORD00024,2025-05-08,C0039,P003,Usb-C Cable,Electronics,South,Online,2,8.99,0.05,Paid,17.08
+ORD00025,2025-04-09,C0007,P009,Backpack,Accessories,West,Retail,1,39.0,0.0,Paid,39.0
+ORD00026,2025-02-06,C0160,P001,Wireless Mouse,Electronics,East,Wholesale,1,18.5,0.0,Paid,18.5
+ORD00027,2025-06-01,C0054,P003,Usb-C Cable,Electronics,North,Wholesale,3,8.99,0.0,Paid,26.97
+ORD00028,2025-04-22,C0217,P006,Desk Lamp,Home & Kitchen,East,Online,3,32.0,0.15,Paid,81.6
+ORD00029,2025-07-27,C0189,P002,Keyboard,Electronics,North,Online,2,29.99,0.1,Paid,53.98
+ORD00030,2025-05-08,C0033,P005,Coffee Mug,Home & Kitchen,West,Wholesale,1,9.5,0.05,Paid,9.02
+ORD00031,2025-02-20,C0182,P006,Desk Lamp,Home & Kitchen,East,Wholesale,1,35.2,0.0,Paid,35.2
+ORD00032,2025-11-13,C0048,P001,Wireless Mouse,Electronics,East,Wholesale,3,16.65,0.0,Paid,49.95
+ORD00033,2025-08-21,C0037,P005,Coffee Mug,Home & Kitchen,Central,Online,5,9.5,0.15,Paid,40.38
+ORD00034,2025-06-10,C0067,P001,Wireless Mouse,Electronics,South,Online,1,20.35,0.0,Pending,20.35
+ORD00035,2025-10-15,C0175,P010,Phone Stand,Accessories,South,Wholesale,5,12.0,0.05,Paid,57.0
+ORD00036,2025-10-26,C0246,P010,Phone Stand,Accessories,Central,Retail,4,10.8,0.0,Paid,43.2
+ORD00037,2025-11-09,C0036,P009,Backpack,Accessories,Central,Online,3,39.0,0.1,Pending,105.3
+ORD00038,2025-06-02,C0186,P002,Keyboard,Electronics,Central,Retail,1,29.99,0.0,Paid,29.99
+ORD00039,2025-04-11,Unknown,P001,Wireless Mouse,Electronics,Central,Online,1,18.5,0.1,Paid,16.65
+ORD00040,2025-11-07,C0168,P004,Water Bottle,Home & Kitchen,West,Online,2,14.0,0.0,Paid,28.0
+ORD00041,2025-04-02,C0058,P003,Usb-C Cable,Electronics,South,Online,4,8.99,0.0,Returned,35.96
+ORD00042,2025-05-09,C0058,P007,Notebook,Stationery,South,Online,2,3.5,0.0,Paid,7.0
+ORD00043,2025-09-29,C0189,P006,Desk Lamp,Home & Kitchen,Central,Retail,3,35.2,0.15,Paid,89.76
+ORD00044,2025-03-27,C0185,P010,Phone Stand,Accessories,Central,Retail,2,13.2,0.1,Paid,23.76
+ORD00045,2025-07-23,C0144,P001,Wireless Mouse,Electronics,South,Retail,2,18.5,0.15,Paid,31.45
+ORD00046,2025-01-23,C0250,P001,Wireless Mouse,Electronics,South,Retail,2,20.35,0.15,Pending,34.6
+ORD00047,2025-05-27,C0186,P004,Water Bottle,Home & Kitchen,North,Online,2,14.0,0.15,Paid,23.8
+ORD00048,2025-06-09,C0219,P008,Pen Set,Stationery,West,Retail,5,5.99,0.05,Paid,28.45
+ORD00049,2025-04-11,C0012,P001,Wireless Mouse,Electronics,East,Online,4,18.5,0.0,Paid,74.0
+ORD00050,2025-02-04,C0215,P002,Keyboard,Electronics,North,Retail,1,29.99,0.15,Paid,25.49
+ORD00051,2025-04-15,C0135,P010,Phone Stand,Accessories,West,Retail,2,12.0,0.15,Paid,20.4
+ORD00052,2025-09-06,C0164,P008,Pen Set,Stationery,South,Online,3,6.59,0.0,Paid,19.77
+ORD00053,2025-04-06,C0152,P003,Usb-C Cable,Electronics,Central,Online,6,8.99,0.15,Paid,45.85
+ORD00054,2025-03-03,C0084,P003,Usb-C Cable,Electronics,North,Retail,1,8.09,0.15,Pending,6.88
+ORD00055,2025-08-21,C0147,P001,Wireless Mouse,Electronics,West,Online,1,20.35,0.1,Pending,18.32
+ORD00056,2025-03-10,C0099,P004,Water Bottle,Home & Kitchen,West,Online,3,15.4,0.1,Paid,41.58
+ORD00057,2025-02-08,C0109,P004,Water Bottle,Home & Kitchen,Central,Retail,5,12.6,0.0,Paid,63.0
+ORD00058,2025-08-23,C0075,P010,Phone Stand,Accessories,South,Wholesale,2,13.2,0.1,Paid,23.76
+ORD00059,2025-08-18,C0007,P010,Phone Stand,Accessories,Central,Retail,3,13.2,0.0,Paid,39.6
+ORD00060,2025-06-14,C0166,P010,Phone Stand,Accessories,East,Online,1,13.2,0.0,Pending,13.2
+ORD00061,2025-10-28,C0132,P001,Wireless Mouse,Electronics,West,Retail,5,16.65,0.1,Paid,74.92
+ORD00062,2025-12-12,C0019,P006,Desk Lamp,Home & Kitchen,East,Online,3,32.0,0.15,Paid,81.6
+ORD00063,2025-12-27,C0167,P010,Phone Stand,Accessories,North,Wholesale,4,13.2,0.15,Paid,44.88
+ORD00064,2025-11-08,C0161,P009,Backpack,Accessories,Central,Retail,2,35.1,0.0,Paid,70.2
+ORD00065,2025-07-22,C0229,P005,Coffee Mug,Home & Kitchen,West,Wholesale,1,10.45,0.05,Returned,9.93
+ORD00066,2025-01-14,C0143,P002,Keyboard,Electronics,North,Online,1,26.99,0.05,Pending,25.64
+ORD00067,2025-08-12,C0016,P009,Backpack,Accessories,West,Online,5,39.0,0.0,Paid,195.0
+ORD00068,2025-06-27,C0028,P010,Phone Stand,Accessories,West,Online,2,12.0,0.0,Paid,24.0
+ORD00069,2025-07-31,C0205,P006,Desk Lamp,Home & Kitchen,West,Online,1,28.8,0.15,Pending,24.48
+ORD00070,2025-10-30,C0153,P006,Desk Lamp,Home & Kitchen,South,Retail,5,35.2,0.0,Paid,176.0
+ORD00071,2025-03-06,C0146,P005,Coffee Mug,Home & Kitchen,North,Wholesale,1,8.55,0.15,Paid,7.27
+ORD00072,2025-06-26,C0205,P009,Backpack,Accessories,North,Retail,6,39.0,0.0,Paid,234.0
+ORD00073,2025-07-16,C0095,P001,Wireless Mouse,Electronics,Central,Retail,1,18.5,0.05,Paid,17.58
+ORD00074,2025-03-24,C0145,P005,Coffee Mug,Home & Kitchen,Central,Retail,3,9.5,0.0,Paid,28.5
+ORD00075,2025-10-15,C0034,P003,Usb-C Cable,Electronics,West,Wholesale,1,8.99,0.0,Paid,8.99
+ORD00076,2025-11-02,C0012,P006,Desk Lamp,Home & Kitchen,North,Retail,4,32.0,0.1,Paid,115.2
+ORD00077,2025-12-07,C0142,P009,Backpack,Accessories,South,Wholesale,3,42.9,0.05,Pending,122.26
+ORD00078,2025-12-04,C0030,P002,Keyboard,Electronics,East,Wholesale,2,29.99,0.0,Paid,59.98
+ORD00079,2025-01-30,C0247,P006,Desk Lamp,Home & Kitchen,South,Wholesale,2,32.0,0.0,Pending,64.0
+ORD00080,2025-11-26,C0017,P004,Water Bottle,Home & Kitchen,West,Online,2,12.6,0.0,Paid,25.2
+ORD00081,2025-02-12,C0240,P002,Keyboard,Electronics,East,Wholesale,2,29.99,0.0,Paid,59.98
+ORD00082,2025-12-26,C0132,P006,Desk Lamp,Home & Kitchen,North,Wholesale,3,32.0,0.05,Paid,91.2
+ORD00083,2025-10-04,C0005,P002,Keyboard,Electronics,South,Retail,3,29.99,0.15,Paid,76.47
+ORD00084,2025-01-12,C0090,P006,Desk Lamp,Home & Kitchen,South,Online,1,28.8,0.0,Paid,28.8
+ORD00085,2025-08-02,C0239,P009,Backpack,Accessories,Unknown,Wholesale,1,35.1,0.15,Paid,29.84
+ORD00086,2025-12-21,C0180,P004,Water Bottle,Home & Kitchen,South,Wholesale,4,12.6,0.0,Paid,50.4
+ORD00087,2025-04-21,C0151,P008,Pen Set,Stationery,East,Wholesale,1,5.99,0.1,Paid,5.39
+ORD00088,2025-01-15,C0192,P010,Phone Stand,Accessories,North,Wholesale,2,12.0,0.15,Paid,20.4
+ORD00089,2025-05-06,C0044,P007,Notebook,Stationery,North,Online,2,3.5,0.15,Paid,5.95
+ORD00090,2025-04-19,C0146,P004,Water Bottle,Home & Kitchen,West,Wholesale,2,12.6,0.0,Paid,25.2
+ORD00091,2025-02-11,C0169,P008,Pen Set,Stationery,Central,Retail,2,5.99,0.1,Paid,10.78
+ORD00092,2025-12-31,C0198,P002,Keyboard,Electronics,Central,Online,1,29.99,0.0,Paid,29.99
+ORD00093,2025-12-16,C0075,P005,Coffee Mug,Home & Kitchen,North,Wholesale,1,9.5,0.05,Paid,9.02
+ORD00094,2025-08-08,C0075,P008,Unknown,Stationery,West,Wholesale,3,5.99,0.0,Paid,17.97
+ORD00095,2025-07-13,C0079,P006,Desk Lamp,Home & Kitchen,East,Retail,3,28.8,0.05,Paid,82.08
+ORD00096,2025-10-02,C0212,P005,Coffee Mug,Home & Kitchen,North,Online,1,9.5,0.1,Paid,8.55
+ORD00097,2025-05-19,C0100,P010,Phone Stand,Accessories,Central,Wholesale,4,13.2,0.05,Paid,50.16
+ORD00098,2025-05-18,C0172,P002,Keyboard,Electronics,South,Online,2,32.99,0.0,Paid,65.98
+ORD00099,2025-02-07,C0247,P005,Coffee Mug,Home & Kitchen,East,Retail,1,8.55,0.0,Paid,8.55
+ORD00100,2025-05-17,C0162,P002,Keyboard,Electronics,West,Wholesale,1,29.99,0.05,Pending,28.49
+ORD00101,2025-11-24,C0011,P006,Desk Lamp,Home & Kitchen,North,Online,1,35.2,0.1,Paid,31.68
+ORD00102,2025-03-19,C0154,P005,Coffee Mug,Home & Kitchen,West,Online,1,9.5,0.15,Paid,8.07
+ORD00103,2025-05-05,C0166,P002,Keyboard,Electronics,North,Wholesale,4,29.99,0.0,Paid,119.96
+ORD00104,2025-11-05,C0104,P001,Wireless Mouse,Electronics,East,Wholesale,2,18.5,0.05,Paid,35.15
+ORD00105,2025-01-15,C0111,P003,Usb-C Cable,Electronics,Central,Online,3,8.99,0.1,Paid,24.27
+ORD00106,2025-04-07,C0229,P004,Water Bottle,Home & Kitchen,East,Wholesale,6,12.6,0.0,Paid,75.6
+ORD00107,2025-05-03,C0074,P006,Desk Lamp,Home & Kitchen,North,Retail,3,35.2,0.15,Paid,89.76
+ORD00108,2025-07-03,C0015,P004,Water Bottle,Home & Kitchen,Central,Online,2,14.0,0.15,Paid,23.8
+ORD00109,2025-08-31,C0164,P002,Keyboard,Electronics,West,Retail,1,29.99,0.05,Paid,28.49
+ORD00110,2025-12-26,C0038,P004,Water Bottle,Home & Kitchen,South,Retail,1,14.0,0.05,Paid,13.3
+ORD00111,2025-04-21,C0104,P008,Pen Set,Stationery,West,Wholesale,2,5.39,0.1,Paid,9.7
+ORD00112,2025-11-24,C0127,P004,Water Bottle,Home & Kitchen,South,Online,4,15.4,0.1,Paid,55.44
+ORD00113,2025-10-23,C0041,P009,Backpack,Accessories,East,Wholesale,2,42.9,0.0,Paid,85.8
+ORD00114,2025-07-01,C0215,P005,Coffee Mug,Home & Kitchen,North,Online,1,9.5,0.05,Paid,9.02
+ORD00115,2025-05-17,C0202,P005,Coffee Mug,Home & Kitchen,West,Online,2,10.45,0.15,Paid,17.76
+ORD00116,2025-03-31,C0075,P003,Usb-C Cable,Electronics,South,Wholesale,2,8.09,0.0,Paid,16.18
+ORD00117,2025-12-30,C0179,P001,Wireless Mouse,Electronics,North,Wholesale,3,18.5,0.1,Paid,49.95
+ORD00118,2025-03-04,C0235,P008,Pen Set,Stationery,South,Retail,2,6.59,0.15,Paid,11.2
+ORD00119,2025-05-28,C0118,P001,Wireless Mouse,Electronics,West,Wholesale,6,16.65,0.15,Paid,84.92
+ORD00120,2025-08-03,C0179,P007,Notebook,Stationery,East,Wholesale,3,3.85,0.15,Paid,9.82
+ORD00121,2025-03-19,C0115,P008,Pen Set,Stationery,South,Retail,3,5.39,0.1,Paid,14.55
+ORD00122,2025-09-21,C0157,P006,Desk Lamp,Home & Kitchen,East,Retail,4,32.0,0.0,Pending,128.0
+ORD00123,2025-10-15,C0178,P002,Keyboard,Electronics,Central,Online,2,29.99,0.0,Paid,59.98
+ORD00124,2025-11-24,C0054,P008,Pen Set,Stationery,North,Wholesale,1,6.59,0.15,Paid,5.6
+ORD00125,2025-10-18,C0096,P001,Wireless Mouse,Electronics,East,Online,3,18.5,0.15,Paid,47.18
+ORD00126,2025-09-20,C0161,P007,Notebook,Stationery,Central,Wholesale,5,3.5,0.15,Paid,14.88
+ORD00127,2025-01-11,C0234,P002,Keyboard,Electronics,South,Wholesale,5,32.99,0.1,Paid,148.46
+ORD00128,2025-08-14,C0053,P005,Coffee Mug,Home & Kitchen,West,Wholesale,2,8.55,0.1,Returned,15.39
+ORD00129,2025-08-03,C0128,P008,Pen Set,Stationery,North,Retail,1,5.99,0.05,Paid,5.69
+ORD00130,2025-10-08,C0103,P009,Backpack,Accessories,North,Retail,2,42.9,0.05,Paid,81.51
+ORD00131,2025-04-08,C0215,P010,Phone Stand,Accessories,Central,Wholesale,2,13.2,0.0,Paid,26.4
+ORD00132,2025-01-17,C0165,P010,Phone Stand,Accessories,North,Retail,3,12.0,0.0,Paid,36.0
+ORD00133,2025-01-27,C0057,P005,Coffee Mug,Home & Kitchen,East,Retail,1,10.45,0.1,Paid,9.4
+ORD00134,2025-07-09,C0122,P005,Coffee Mug,Home & Kitchen,South,Retail,1,10.45,0.05,Paid,9.93
+ORD00135,2025-01-29,C0149,P005,Coffee Mug,Home & Kitchen,East,Wholesale,3,9.5,0.1,Paid,25.65
+ORD00136,2025-02-24,C0111,P007,Notebook,Stationery,Central,Online,3,3.5,0.0,Paid,10.5
+ORD00137,2025-12-03,C0190,P004,Water Bottle,Home & Kitchen,East,Online,1,14.0,0.05,Paid,13.3
+ORD00138,2025-07-20,C0040,P010,Phone Stand,Accessories,North,Online,2,10.8,0.0,Paid,21.6
+ORD00139,2025-05-11,C0242,P008,Pen Set,Stationery,Central,Wholesale,2,5.99,0.0,Paid,11.98
+ORD00140,2025-11-01,C0189,P005,Coffee Mug,Home & Kitchen,North,Retail,1,9.5,0.0,Paid,9.5
+ORD00141,2025-03-22,C0215,P008,Pen Set,Stationery,Central,Retail,4,6.59,0.0,Pending,26.36
+ORD00142,2025-02-16,C0032,P010,Phone Stand,Accessories,South,Wholesale,1,12.0,0.0,Paid,12.0
+ORD00143,2025-01-07,C0137,P005,Coffee Mug,Home & Kitchen,East,Retail,2,10.45,0.05,Pending,19.85
+ORD00144,2025-04-13,C0017,P002,Keyboard,Electronics,East,Online,4,29.99,0.0,Pending,119.96
+ORD00145,2025-02-08,C0015,P008,Pen Set,Stationery,North,Online,2,5.99,0.0,Paid,11.98
+ORD00146,2025-04-18,C0126,P001,Wireless Mouse,Electronics,South,Wholesale,5,18.5,0.05,Paid,87.88
+ORD00147,2025-04-06,C0227,P007,Notebook,Stationery,East,Wholesale,1,3.5,0.1,Paid,3.15
+ORD00148,2025-08-24,C0185,P001,Wireless Mouse,Electronics,West,Wholesale,2,20.35,0.0,Paid,40.7
+ORD00149,2025-03-06,C0222,P009,Backpack,Accessories,North,Wholesale,2,39.0,0.15,Paid,66.3
+ORD00150,2025-06-02,C0176,P002,Keyboard,Electronics,North,Online,2,32.99,0.0,Paid,65.98
+ORD00151,2025-07-06,C0250,P009,Backpack,Accessories,Central,Online,3,39.0,0.15,Paid,99.45
+ORD00152,2025-03-03,C0077,P006,Desk Lamp,Home & Kitchen,South,Online,6,32.0,0.1,Paid,172.8
+ORD00153,2025-08-31,C0237,P008,Pen Set,Stationery,South,Wholesale,5,6.59,0.0,Paid,32.95
+ORD00154,2025-09-19,C0005,P009,Backpack,Accessories,Central,Retail,1,39.0,0.0,Paid,39.0
+ORD00155,2025-06-27,C0082,P004,Water Bottle,Home & Kitchen,North,Wholesale,6,15.4,0.05,Paid,87.78
+ORD00156,2025-11-25,C0068,P008,Pen Set,Stationery,Central,Retail,4,5.39,0.05,Paid,20.48
+ORD00157,2025-05-17,C0195,P003,Usb-C Cable,Electronics,North,Retail,1,9.89,0.1,Paid,8.9
+ORD00158,2025-08-14,C0216,P008,Pen Set,Stationery,West,Wholesale,5,5.99,0.05,Paid,28.45
+ORD00159,2025-11-12,C0176,P010,Phone Stand,Accessories,Central,Online,2,13.2,0.15,Paid,22.44
+ORD00160,2025-04-25,C0186,P008,Pen Set,Stationery,East,Retail,5,6.59,0.05,Paid,31.3
+ORD00161,2025-12-02,C0168,P001,Wireless Mouse,Electronics,West,Online,5,18.5,0.05,Paid,87.88
+ORD00162,2025-12-11,C0181,P009,Backpack,Accessories,South,Wholesale,2,42.9,0.05,Paid,81.51
+ORD00163,2025-11-10,C0249,P007,Notebook,Stationery,East,Wholesale,5,3.85,0.0,Paid,19.25
+ORD00164,2025-12-22,C0002,P005,Coffee Mug,Home & Kitchen,Central,Online,4,9.5,0.1,Paid,34.2
+ORD00165,2025-07-07,C0192,P001,Wireless Mouse,Electronics,Central,Wholesale,3,18.5,0.05,Paid,52.72
+ORD00166,2025-11-15,C0156,P010,Phone Stand,Accessories,West,Wholesale,2,12.0,0.15,Paid,20.4
+ORD00167,2025-08-30,C0068,P004,Water Bottle,Home & Kitchen,East,Online,1,14.0,0.1,Paid,12.6
+ORD00168,2025-04-30,C0210,P010,Phone Stand,Accessories,South,Retail,2,12.0,0.15,Paid,20.4
+ORD00169,2025-01-07,C0029,P003,Usb-C Cable,Electronics,East,Online,3,8.99,0.05,Paid,25.62
+ORD00170,2025-10-12,C0004,P007,Notebook,Stationery,North,Wholesale,2,3.5,0.15,Paid,5.95
+ORD00171,2025-10-15,C0130,P007,Notebook,Stationery,West,Retail,4,3.5,0.05,Paid,13.3
+ORD00172,2025-01-21,C0047,P001,Wireless Mouse,Electronics,Central,Wholesale,6,18.5,0.1,Paid,99.9
+ORD00173,2025-09-14,C0058,P009,Backpack,Accessories,West,Retail,2,39.0,0.0,Paid,78.0
+ORD00174,2025-10-01,C0015,P001,Wireless Mouse,Electronics,West,Wholesale,3,18.5,0.1,Paid,49.95
+ORD00175,2025-06-23,C0050,P001,Wireless Mouse,Electronics,West,Wholesale,1,18.5,0.05,Paid,17.58
+ORD00176,2025-02-15,C0015,P005,Coffee Mug,Home & Kitchen,North,Retail,5,9.5,0.0,Paid,47.5
+ORD00177,2025-11-15,C0214,P004,Unknown,Home & Kitchen,Central,Online,2,12.6,0.0,Paid,25.2
+ORD00178,2025-11-16,C0082,P001,Wireless Mouse,Electronics,East,Online,1,18.5,0.0,Paid,18.5
+ORD00179,2025-08-02,C0179,P006,Desk Lamp,Home & Kitchen,North,Online,5,32.0,0.1,Returned,144.0
+ORD00180,2025-06-10,C0202,P006,Desk Lamp,Home & Kitchen,South,Online,3,32.0,0.0,Paid,96.0
+ORD00181,2025-03-18,C0116,P009,Backpack,Accessories,South,Retail,2,35.1,0.0,Returned,70.2
+ORD00182,2025-05-23,C0226,P010,Phone Stand,Accessories,South,Wholesale,3,12.0,0.1,Paid,32.4
+ORD00183,2025-09-19,C0073,P003,Usb-C Cable,Electronics,North,Retail,5,8.09,0.1,Paid,36.4
+ORD00184,2025-11-14,C0111,P002,Keyboard,Electronics,Unknown,Wholesale,3,29.99,0.05,Pending,85.47
+ORD00185,2025-01-03,C0127,P004,Water Bottle,Home & Kitchen,North,Retail,3,14.0,0.05,Paid,39.9
+ORD00186,2025-10-28,C0243,P007,Notebook,Stationery,South,Wholesale,3,3.15,0.1,Paid,8.5
+ORD00187,2025-10-27,C0082,P007,Notebook,Stationery,South,Wholesale,2,3.5,0.15,Returned,5.95
+ORD00188,2025-07-21,C0243,P009,Backpack,Accessories,East,Online,2,39.0,0.15,Paid,66.3
+ORD00189,2025-12-16,C0213,P001,Wireless Mouse,Electronics,South,Online,4,16.65,0.1,Paid,59.94
+ORD00190,2025-06-26,C0179,P004,Water Bottle,Home & Kitchen,North,Retail,2,14.0,0.15,Paid,23.8
+ORD00191,2025-09-19,C0039,P004,Water Bottle,Home & Kitchen,South,Wholesale,5,14.0,0.05,Paid,66.5
+ORD00192,2025-08-13,C0099,P003,Usb-C Cable,Electronics,South,Retail,3,9.89,0.0,Paid,29.67
+ORD00193,2025-02-10,C0062,P002,Keyboard,Electronics,West,Online,1,32.99,0.0,Paid,32.99
+ORD00194,2025-12-11,C0249,P007,Notebook,Stationery,West,Retail,1,3.5,0.05,Paid,3.32
+ORD00195,2025-10-28,C0151,P001,Wireless Mouse,Electronics,East,Retail,4,18.5,0.05,Paid,70.3
+ORD00196,2025-12-16,C0105,P010,Phone Stand,Accessories,North,Online,2,12.0,0.1,Paid,21.6
+ORD00197,2025-10-11,C0121,P001,Wireless Mouse,Electronics,East,Online,1,18.5,0.15,Paid,15.72
+ORD00198,2025-11-08,C0156,P001,Wireless Mouse,Electronics,West,Wholesale,4,18.5,0.15,Paid,62.9
+ORD00199,2025-01-20,C0026,P002,Keyboard,Electronics,Central,Online,1,32.99,0.05,Paid,31.34
+ORD00200,2025-06-28,C0206,P005,Coffee Mug,Home & Kitchen,West,Retail,1,8.55,0.1,Returned,7.7
+ORD00201,2025-08-05,C0050,P008,Pen Set,Stationery,Central,Online,3,5.99,0.05,Paid,17.07
+ORD00202,2025-11-04,C0080,P006,Desk Lamp,Home & Kitchen,South,Retail,1,35.2,0.1,Paid,31.68
+ORD00203,2025-12-18,C0102,P002,Keyboard,Electronics,Central,Wholesale,1,32.99,0.0,Paid,32.99
+ORD00204,2025-04-24,C0210,P007,Notebook,Stationery,North,Retail,5,3.5,0.0,Paid,17.5
+ORD00205,2025-10-16,C0001,P008,Pen Set,Stationery,East,Wholesale,4,5.99,0.15,Paid,20.37
+ORD00206,2025-07-11,C0198,P009,Backpack,Accessories,North,Online,1,39.0,0.0,Returned,39.0
+ORD00207,2025-11-20,C0098,P009,Backpack,Accessories,Central,Retail,1,35.1,0.1,Paid,31.59
+ORD00208,2025-10-06,C0083,P006,Desk Lamp,Home & Kitchen,Central,Wholesale,5,35.2,0.0,Paid,176.0
+ORD00209,2025-05-23,C0065,P006,Desk Lamp,Home & Kitchen,West,Retail,3,35.2,0.15,Paid,89.76
+ORD00210,2025-10-18,C0172,P009,Backpack,Accessories,South,Wholesale,3,35.1,0.05,Paid,100.04
+ORD00211,2025-01-03,C0085,P010,Phone Stand,Accessories,South,Retail,4,10.8,0.1,Paid,38.88
+ORD00212,2025-10-31,C0037,P010,Phone Stand,Accessories,West,Wholesale,1,13.2,0.05,Paid,12.54
+ORD00213,2025-01-21,C0151,P006,Desk Lamp,Home & Kitchen,East,Wholesale,4,32.0,0.15,Pending,108.8
+ORD00214,2025-09-28,C0068,P009,Backpack,Accessories,Central,Online,3,39.0,0.05,Paid,111.15
+ORD00215,2025-01-27,C0157,P004,Water Bottle,Home & Kitchen,West,Wholesale,1,14.0,0.0,Paid,14.0
+ORD00216,2025-05-12,C0090,P002,Keyboard,Electronics,North,Retail,2,32.99,0.05,Paid,62.68
+ORD00217,2025-10-25,C0184,P010,Phone Stand,Accessories,West,Retail,4,10.8,0.0,Paid,43.2
+ORD00218,2025-04-28,C0021,P010,Phone Stand,Accessories,West,Online,1,13.2,0.0,Paid,13.2
+ORD00219,2025-05-05,C0170,P010,Phone Stand,Accessories,North,Retail,1,10.8,0.05,Paid,10.26
+ORD00220,2025-03-01,C0167,P002,Keyboard,Electronics,South,Online,3,29.99,0.0,Paid,89.97
+ORD00221,2025-03-10,C0175,P010,Phone Stand,Accessories,North,Wholesale,2,12.0,0.1,Paid,21.6
+ORD00222,2025-05-23,C0163,P007,Notebook,Stationery,West,Wholesale,2,3.85,0.05,Paid,7.32
+ORD00223,2025-11-16,C0035,P009,Backpack,Accessories,Central,Retail,2,39.0,0.05,Paid,74.1
+ORD00224,2025-10-07,C0188,P007,Notebook,Stationery,East,Retail,3,3.5,0.0,Pending,10.5
+ORD00225,2025-06-13,C0131,P004,Water Bottle,Home & Kitchen,North,Online,1,12.6,0.05,Paid,11.97
+ORD00226,2025-11-12,C0130,P007,Notebook,Stationery,West,Online,1,3.15,0.1,Paid,2.84
+ORD00227,2025-03-08,C0246,P005,Coffee Mug,Home & Kitchen,West,Online,1,9.5,0.0,Paid,9.5
+ORD00228,2025-09-15,C0102,P006,Desk Lamp,Home & Kitchen,North,Wholesale,1,32.0,0.0,Paid,32.0
+ORD00229,2025-02-05,C0197,P004,Water Bottle,Home & Kitchen,Central,Online,1,14.0,0.0,Paid,14.0
+ORD00230,2025-02-24,C0144,P010,Phone Stand,Accessories,West,Online,1,10.8,0.1,Returned,9.72
+ORD00231,2025-10-06,C0092,P003,Usb-C Cable,Electronics,East,Retail,5,9.89,0.15,Paid,42.03
+ORD00232,2025-10-13,C0149,P008,Pen Set,Stationery,West,Retail,2,5.39,0.0,Paid,10.78
+ORD00233,2025-02-07,C0244,P001,Wireless Mouse,Electronics,South,Online,3,18.5,0.1,Paid,49.95
+ORD00234,2025-12-07,C0002,P002,Keyboard,Electronics,East,Online,2,26.99,0.0,Paid,53.98
+ORD00235,2025-07-15,C0210,P003,Usb-C Cable,Electronics,East,Retail,2,8.99,0.05,Paid,17.08
+ORD00236,2025-08-27,C0049,P005,Coffee Mug,Home & Kitchen,South,Retail,2,9.5,0.0,Paid,19.0
+ORD00237,2025-12-02,C0007,P008,Pen Set,Stationery,West,Retail,2,5.99,0.0,Paid,11.98
+ORD00238,2025-07-25,C0020,P003,Usb-C Cable,Electronics,South,Retail,1,8.99,0.0,Paid,8.99
+ORD00239,2025-04-20,C0080,P006,Desk Lamp,Home & Kitchen,Central,Wholesale,2,28.8,0.05,Paid,54.72
+ORD00240,2025-01-25,C0079,P009,Backpack,Accessories,West,Online,3,39.0,0.1,Paid,105.3
+ORD00241,2025-06-09,C0093,P004,Water Bottle,Home & Kitchen,East,Retail,2,14.0,0.0,Paid,28.0
+ORD00242,2025-09-23,C0089,P003,Usb-C Cable,Electronics,South,Retail,2,9.89,0.05,Paid,18.79
+ORD00243,2025-04-09,C0149,P008,Pen Set,Stationery,North,Retail,2,5.99,0.05,Paid,11.38
+ORD00244,2025-04-11,C0103,P001,Wireless Mouse,Electronics,West,Online,2,16.65,0.1,Paid,29.97
+ORD00245,2025-04-26,C0191,P006,Desk Lamp,Home & Kitchen,Central,Wholesale,2,35.2,0.05,Paid,66.88
+ORD00246,2025-07-02,C0130,P007,Notebook,Stationery,East,Online,3,3.85,0.15,Paid,9.82
+ORD00247,2025-03-06,C0013,P010,Phone Stand,Accessories,Central,Retail,1,13.2,0.0,Paid,13.2
+ORD00248,2025-06-09,C0164,P005,Coffee Mug,Home & Kitchen,North,Wholesale,4,10.45,0.0,Paid,41.8
+ORD00249,2025-10-09,C0196,P005,Coffee Mug,Home & Kitchen,South,Retail,4,10.45,0.05,Paid,39.71
+ORD00250,2025-01-21,C0042,P004,Water Bottle,Home & Kitchen,Central,Online,4,14.0,0.0,Paid,56.0
+ORD00251,2025-05-10,C0060,P008,Pen Set,Stationery,Central,Online,2,5.39,0.0,Pending,10.78
+ORD00252,2025-09-04,C0034,P008,Pen Set,Stationery,East,Retail,2,5.99,0.0,Paid,11.98
+ORD00253,2025-03-10,C0160,P007,Notebook,Stationery,West,Online,2,3.5,0.15,Paid,5.95
+ORD00254,2025-04-19,C0179,P008,Pen Set,Stationery,East,Online,1,5.99,0.15,Paid,5.09
+ORD00255,2025-05-19,C0180,P008,Pen Set,Stationery,East,Wholesale,2,5.99,0.05,Paid,11.38
+ORD00256,2025-02-07,C0111,P010,Phone Stand,Accessories,West,Online,1,12.0,0.0,Returned,12.0
+ORD00257,2025-11-20,C0078,P002,Keyboard,Electronics,North,Online,1,29.99,0.0,Paid,29.99
+ORD00258,2025-05-20,C0091,P002,Keyboard,Electronics,South,Retail,2,29.99,0.15,Paid,50.98
+ORD00259,2025-07-02,C0201,P002,Keyboard,Electronics,North,Wholesale,1,26.99,0.1,Paid,24.29
+ORD00260,2025-08-01,C0172,P002,Keyboard,Electronics,East,Retail,5,29.99,0.0,Paid,149.95
+ORD00261,2025-09-25,C0233,P003,Usb-C Cable,Electronics,South,Online,3,8.09,0.15,Paid,20.63
+ORD00262,2025-08-12,C0203,P008,Pen Set,Stationery,East,Online,4,5.99,0.1,Paid,21.56
+ORD00263,2025-10-10,C0050,P002,Keyboard,Electronics,East,Wholesale,1,32.99,0.1,Paid,29.69
+ORD00264,2025-07-10,C0118,P005,Coffee Mug,Home & Kitchen,East,Wholesale,3,9.5,0.15,Paid,24.22
+ORD00265,2025-07-05,C0144,P009,Backpack,Accessories,North,Online,4,39.0,0.05,Returned,148.2
+ORD00266,2025-12-20,C0235,P008,Pen Set,Stationery,North,Retail,1,5.99,0.15,Paid,5.09
+ORD00267,2025-04-22,C0013,P007,Notebook,Stationery,North,Retail,3,3.5,0.0,Paid,10.5
+ORD00268,2025-01-20,C0075,P006,Desk Lamp,Home & Kitchen,East,Wholesale,4,28.8,0.05,Returned,109.44
+ORD00269,2025-01-20,C0138,P004,Water Bottle,Home & Kitchen,East,Retail,2,14.0,0.15,Paid,23.8
+ORD00270,2025-07-21,C0038,P006,Desk Lamp,Home & Kitchen,West,Online,3,35.2,0.15,Paid,89.76
+ORD00271,2025-01-14,C0003,P007,Notebook,Stationery,Central,Retail,5,3.85,0.1,Paid,17.32
+ORD00272,2025-06-08,C0188,P008,Pen Set,Stationery,West,Wholesale,3,5.99,0.0,Paid,17.97
+ORD00273,2025-03-17,C0030,P003,Usb-C Cable,Electronics,South,Retail,1,9.89,0.15,Paid,8.41
+ORD00274,2025-12-16,C0183,P003,Usb-C Cable,Electronics,North,Wholesale,2,8.99,0.0,Paid,17.98
+ORD00275,2025-09-08,C0047,P004,Water Bottle,Home & Kitchen,East,Online,1,14.0,0.1,Paid,12.6
+ORD00276,2025-05-28,C0240,P001,Wireless Mouse,Electronics,East,Wholesale,2,18.5,0.1,Paid,33.3
+ORD00277,2025-03-02,C0138,P009,Backpack,Accessories,South,Wholesale,6,42.9,0.15,Paid,218.79
+ORD00278,2025-12-31,C0051,P006,Desk Lamp,Home & Kitchen,Central,Wholesale,1,28.8,0.0,Paid,28.8
+ORD00279,2025-11-16,C0165,P010,Phone Stand,Accessories,West,Online,5,13.2,0.15,Paid,56.1
+ORD00280,2025-09-17,C0126,P005,Coffee Mug,Home & Kitchen,South,Wholesale,3,9.5,0.0,Paid,28.5
+ORD00281,2025-12-30,C0188,P004,Water Bottle,Home & Kitchen,North,Wholesale,4,14.0,0.1,Paid,50.4
+ORD00282,2025-04-16,C0158,P004,Water Bottle,Home & Kitchen,West,Wholesale,1,14.0,0.05,Paid,13.3
+ORD00283,2025-08-05,C0205,P008,Pen Set,Stationery,West,Online,6,5.99,0.15,Paid,30.55
+ORD00284,2025-01-21,C0196,P004,Water Bottle,Home & Kitchen,South,Online,3,14.0,0.05,Paid,39.9
+ORD00285,2025-05-28,C0216,P002,Keyboard,Electronics,Central,Retail,3,29.99,0.0,Paid,89.97
+ORD00286,2025-03-23,C0069,P009,Backpack,Accessories,East,Wholesale,2,42.9,0.0,Paid,85.8
+ORD00287,2025-12-07,C0128,P001,Wireless Mouse,Electronics,West,Online,2,16.65,0.15,Paid,28.3
+ORD00288,2025-11-23,C0086,P002,Keyboard,Electronics,North,Online,3,29.99,0.15,Paid,76.47
+ORD00289,2025-01-17,C0098,P010,Phone Stand,Accessories,South,Online,2,10.8,0.0,Paid,21.6
+ORD00290,2025-03-07,C0074,P002,Keyboard,Electronics,South,Wholesale,3,26.99,0.15,Paid,68.82
+ORD00291,2025-02-28,C0138,P008,Pen Set,Stationery,East,Wholesale,4,5.99,0.0,Paid,23.96
+ORD00292,2025-03-09,C0110,P007,Notebook,Stationery,West,Retail,5,3.5,0.15,Paid,14.88
+ORD00293,2025-06-17,C0058,P004,Water Bottle,Home & Kitchen,West,Retail,5,14.0,0.0,Paid,70.0
+ORD00294,2025-02-13,C0097,P009,Backpack,Accessories,South,Wholesale,1,39.0,0.1,Paid,35.1
+ORD00295,2025-11-03,C0011,P002,Keyboard,Electronics,West,Retail,1,32.99,0.1,Paid,29.69
+ORD00296,2025-02-16,C0143,P004,Water Bottle,Home & Kitchen,South,Retail,1,12.6,0.1,Paid,11.34
+ORD00297,2025-12-31,C0003,P002,Unknown,Electronics,East,Retail,2,29.99,0.05,Returned,56.98
+ORD00298,2025-06-25,C0107,P001,Wireless Mouse,Electronics,Central,Retail,3,20.35,0.05,Pending,58.0
+ORD00299,2025-01-21,C0158,P007,Notebook,Stationery,Unknown,Retail,6,3.85,0.1,Returned,20.79
+ORD00300,2025-11-21,C0025,P010,Phone Stand,Accessories,East,Online,2,12.0,0.1,Paid,21.6
+ORD00301,2025-08-15,C0189,P002,Keyboard,Electronics,West,Online,1,32.99,0.0,Paid,32.99
+ORD00302,2025-12-30,C0108,P002,Keyboard,Electronics,North,Online,1,29.99,0.0,Paid,29.99
+ORD00303,2025-09-05,C0218,P010,Phone Stand,Accessories,North,Online,1,12.0,0.05,Paid,11.4
+ORD00304,2025-11-10,C0075,P009,Backpack,Accessories,North,Wholesale,3,39.0,0.0,Paid,117.0
+ORD00305,2025-09-29,C0162,P003,Usb-C Cable,Electronics,South,Wholesale,1,9.89,0.1,Paid,8.9
+ORD00306,2025-01-01,C0200,P006,Desk Lamp,Home & Kitchen,East,Retail,4,32.0,0.0,Paid,128.0
+ORD00307,2025-10-29,C0244,P005,Coffee Mug,Home & Kitchen,West,Online,1,10.45,0.0,Paid,10.45
+ORD00308,2025-08-07,C0151,P002,Keyboard,Electronics,East,Wholesale,3,29.99,0.0,Paid,89.97
+ORD00309,2025-11-24,C0190,P006,Desk Lamp,Home & Kitchen,East,Wholesale,1,35.2,0.05,Paid,33.44
+ORD00310,2025-04-12,C0215,P009,Backpack,Accessories,North,Wholesale,2,39.0,0.05,Paid,74.1
+ORD00311,2025-06-22,C0071,P003,Usb-C Cable,Electronics,North,Wholesale,4,8.99,0.1,Paid,32.36
+ORD00312,2025-11-13,C0164,P003,Usb-C Cable,Electronics,North,Retail,5,9.89,0.0,Paid,49.45
+ORD00313,2025-11-05,C0227,P008,Pen Set,Stationery,North,Wholesale,2,5.99,0.0,Paid,11.98
+ORD00314,2025-12-27,C0125,P004,Water Bottle,Home & Kitchen,North,Wholesale,5,14.0,0.15,Paid,59.5
+ORD00315,2025-09-12,C0149,P003,Usb-C Cable,Electronics,Central,Online,1,8.99,0.05,Paid,8.54
+ORD00316,2025-11-20,C0035,P005,Coffee Mug,Home & Kitchen,Unknown,Retail,1,10.45,0.0,Paid,10.45
+ORD00317,2025-03-17,C0174,P007,Notebook,Stationery,North,Wholesale,2,3.5,0.0,Paid,7.0
+ORD00318,2025-02-07,C0020,P006,Desk Lamp,Home & Kitchen,North,Online,3,32.0,0.05,Paid,91.2
+ORD00319,2025-03-17,C0173,P007,Notebook,Stationery,East,Retail,1,3.5,0.1,Pending,3.15
+ORD00320,2025-09-14,C0072,P002,Keyboard,Electronics,North,Retail,2,26.99,0.0,Paid,53.98
+ORD00321,2025-12-28,C0193,P006,Desk Lamp,Home & Kitchen,North,Online,1,32.0,0.15,Paid,27.2
+ORD00322,2025-12-06,C0056,P008,Pen Set,Stationery,North,Online,2,6.59,0.15,Paid,11.2
+ORD00323,2025-12-19,C0090,P001,Wireless Mouse,Electronics,Central,Online,1,18.5,0.0,Paid,18.5
+ORD00324,2025-09-22,C0088,P010,Phone Stand,Accessories,Central,Online,2,10.8,0.0,Paid,21.6
+ORD00325,2025-02-08,C0141,P005,Coffee Mug,Home & Kitchen,East,Retail,2,8.55,0.05,Paid,16.24
+ORD00326,2025-11-28,C0072,P001,Wireless Mouse,Electronics,Central,Online,2,18.5,0.15,Paid,31.45
+ORD00327,2025-09-07,C0197,P001,Wireless Mouse,Electronics,North,Wholesale,4,18.5,0.15,Paid,62.9
+ORD00328,2025-05-26,C0194,P001,Wireless Mouse,Electronics,West,Retail,3,18.5,0.0,Paid,55.5
+ORD00329,2025-03-25,C0113,P002,Keyboard,Electronics,North,Retail,1,29.99,0.05,Paid,28.49
+ORD00330,2025-04-15,C0202,P007,Notebook,Stationery,South,Wholesale,2,3.85,0.05,Paid,7.32
+ORD00331,2025-02-08,C0028,P002,Keyboard,Electronics,East,Retail,1,26.99,0.05,Paid,25.64
+ORD00332,2025-03-22,C0169,P006,Desk Lamp,Home & Kitchen,West,Wholesale,4,32.0,0.05,Paid,121.6
+ORD00333,2025-05-07,C0223,P010,Phone Stand,Accessories,North,Wholesale,5,10.8,0.0,Paid,54.0
+ORD00334,2025-04-09,C0173,P005,Coffee Mug,Home & Kitchen,North,Online,3,9.5,0.0,Paid,28.5
+ORD00335,2025-06-05,C0172,P002,Keyboard,Electronics,North,Wholesale,2,29.99,0.05,Paid,56.98
+ORD00336,2025-06-16,C0034,P010,Phone Stand,Accessories,West,Online,2,12.0,0.1,Paid,21.6
+ORD00337,2025-10-02,C0157,P001,Wireless Mouse,Electronics,South,Retail,2,18.5,0.1,Paid,33.3
+ORD00338,2025-06-25,C0116,P001,Wireless Mouse,Electronics,West,Retail,1,20.35,0.0,Paid,20.35
+ORD00339,2025-12-10,C0187,P001,Wireless Mouse,Electronics,East,Wholesale,1,20.35,0.15,Paid,17.3
+ORD00340,2025-08-22,C0051,P006,Desk Lamp,Home & Kitchen,South,Retail,5,32.0,0.05,Paid,152.0
+ORD00341,2025-05-02,C0125,P005,Coffee Mug,Home & Kitchen,Central,Retail,2,10.45,0.1,Paid,18.81
+ORD00342,2025-07-20,C0113,P007,Notebook,Stationery,Central,Online,2,3.5,0.05,Returned,6.65
+ORD00343,2025-03-10,C0165,P004,Water Bottle,Home & Kitchen,North,Online,1,14.0,0.15,Paid,11.9
+ORD00344,2025-02-11,C0098,P006,Desk Lamp,Home & Kitchen,Central,Wholesale,1,32.0,0.0,Paid,32.0
+ORD00345,2025-04-02,C0191,P005,Coffee Mug,Home & Kitchen,Central,Wholesale,6,9.5,0.15,Paid,48.45
+ORD00346,2025-04-09,C0082,P004,Water Bottle,Home & Kitchen,North,Retail,2,12.6,0.05,Paid,23.94
+ORD00347,2025-05-25,C0101,P005,Coffee Mug,Home & Kitchen,West,Retail,1,10.45,0.05,Paid,9.93
+ORD00348,2025-02-16,C0140,P005,Coffee Mug,Home & Kitchen,Central,Retail,3,10.45,0.05,Paid,29.78
+ORD00349,2025-02-15,C0250,P005,Coffee Mug,Home & Kitchen,West,Retail,4,9.5,0.0,Pending,38.0
+ORD00350,2025-11-04,C0096,P010,Phone Stand,Accessories,South,Retail,6,12.0,0.05,Paid,68.4
+ORD00351,2025-07-22,C0192,P008,Pen Set,Stationery,North,Wholesale,2,5.99,0.0,Paid,11.98
+ORD00352,2025-04-02,C0179,P005,Coffee Mug,Home & Kitchen,West,Wholesale,6,9.5,0.15,Paid,48.45
+ORD00353,2025-12-03,C0081,P009,Backpack,Accessories,North,Online,1,42.9,0.05,Paid,40.75
+ORD00354,2025-07-08,C0031,P003,Usb-C Cable,Electronics,South,Retail,2,9.89,0.15,Paid,16.81
+ORD00355,2025-11-16,C0126,P003,Usb-C Cable,Electronics,Central,Retail,3,8.99,0.0,Paid,26.97
+ORD00356,2025-01-19,C0114,P008,Pen Set,Stationery,South,Online,2,5.99,0.05,Paid,11.38
+ORD00357,2025-05-21,C0232,P009,Backpack,Accessories,Central,Online,3,42.9,0.0,Paid,128.7
+ORD00358,2025-10-17,C0174,P002,Keyboard,Electronics,West,Retail,1,26.99,0.05,Paid,25.64
+ORD00359,2025-06-22,C0224,P003,Usb-C Cable,Electronics,South,Online,3,9.89,0.15,Paid,25.22
+ORD00360,2025-06-11,C0234,P006,Desk Lamp,Home & Kitchen,West,Retail,2,28.8,0.1,Paid,51.84
+ORD00361,2025-10-17,C0039,P010,Phone Stand,Accessories,East,Wholesale,2,12.0,0.05,Paid,22.8
+ORD00362,2025-08-21,C0158,P007,Notebook,Stationery,Central,Online,2,3.15,0.15,Paid,5.36
+ORD00363,2025-07-02,C0023,P003,Usb-C Cable,Electronics,South,Retail,3,8.09,0.1,Paid,21.84
+ORD00364,2025-01-14,C0178,P004,Water Bottle,Home & Kitchen,West,Retail,3,14.0,0.1,Paid,37.8
+ORD00365,2025-07-24,C0059,P006,Desk Lamp,Home & Kitchen,South,Wholesale,3,32.0,0.0,Paid,96.0
+ORD00366,2025-07-23,C0049,P002,Unknown,Electronics,North,Wholesale,3,26.99,0.0,Paid,80.97
+ORD00367,2025-12-09,C0088,P010,Phone Stand,Accessories,South,Online,3,10.8,0.15,Pending,27.54
+ORD00368,2025-05-17,C0155,P009,Backpack,Accessories,South,Retail,2,39.0,0.05,Paid,74.1
+ORD00369,2025-06-28,C0165,P001,Wireless Mouse,Electronics,North,Retail,2,18.5,0.0,Paid,37.0
+ORD00370,2025-06-24,C0023,P009,Backpack,Accessories,Central,Online,3,39.0,0.05,Paid,111.15
+ORD00371,2025-09-30,C0196,P001,Wireless Mouse,Electronics,North,Retail,1,18.5,0.0,Paid,18.5
+ORD00372,2025-10-25,C0145,P003,Usb-C Cable,Electronics,Central,Retail,3,9.89,0.1,Paid,26.7
+ORD00373,2025-09-13,C0206,P003,Usb-C Cable,Electronics,East,Online,2,8.99,0.1,Paid,16.18
+ORD00374,2025-01-31,C0130,P002,Keyboard,Electronics,North,Online,3,29.99,0.05,Paid,85.47
+ORD00375,2025-12-09,C0173,P006,Desk Lamp,Home & Kitchen,Central,Retail,1,35.2,0.0,Paid,35.2
+ORD00376,2025-01-28,C0070,P007,Notebook,Stationery,West,Online,1,3.5,0.1,Paid,3.15
+ORD00377,2025-09-09,C0235,P006,Desk Lamp,Home & Kitchen,East,Online,3,35.2,0.0,Paid,105.6
+ORD00378,2025-10-30,C0053,P006,Desk Lamp,Home & Kitchen,South,Retail,2,32.0,0.15,Paid,54.4
+ORD00379,2025-12-22,C0142,P008,Pen Set,Stationery,South,Wholesale,4,5.39,0.0,Paid,21.56
+ORD00380,2025-01-24,C0029,P006,Desk Lamp,Home & Kitchen,East,Online,2,32.0,0.1,Paid,57.6
+ORD00381,2025-04-29,C0156,P010,Phone Stand,Accessories,North,Retail,3,12.0,0.1,Paid,32.4
+ORD00382,2025-06-11,C0165,P005,Coffee Mug,Home & Kitchen,Central,Online,1,8.55,0.0,Paid,8.55
+ORD00383,2025-01-16,C0208,P007,Notebook,Stationery,East,Online,2,3.5,0.1,Paid,6.3
+ORD00384,2025-06-09,C0075,P004,Water Bottle,Home & Kitchen,North,Wholesale,4,12.6,0.0,Paid,50.4
+ORD00385,2025-06-06,C0098,P006,Desk Lamp,Home & Kitchen,South,Online,1,32.0,0.1,Paid,28.8
+ORD00386,2025-04-29,C0133,P010,Phone Stand,Accessories,West,Retail,3,10.8,0.05,Returned,30.78
+ORD00387,2025-03-31,C0236,P006,Desk Lamp,Home & Kitchen,South,Online,2,32.0,0.0,Paid,64.0
+ORD00388,2025-12-26,C0068,P003,Usb-C Cable,Electronics,West,Wholesale,1,9.89,0.05,Paid,9.4
+ORD00389,2025-02-26,C0047,P004,Water Bottle,Home & Kitchen,North,Retail,2,14.0,0.0,Paid,28.0
+ORD00390,2025-12-27,C0203,P002,Keyboard,Electronics,North,Retail,1,29.99,0.05,Paid,28.49
+ORD00391,2025-10-21,C0062,P010,Phone Stand,Accessories,South,Retail,3,13.2,0.0,Paid,39.6
+ORD00392,2025-01-08,C0172,P003,Usb-C Cable,Electronics,Central,Wholesale,1,9.89,0.1,Paid,8.9
+ORD00393,2025-03-11,C0169,P002,Keyboard,Electronics,West,Wholesale,4,29.99,0.1,Returned,107.96
+ORD00394,2025-05-19,C0101,P010,Phone Stand,Accessories,North,Retail,2,12.0,0.05,Paid,22.8
+ORD00395,2025-09-17,C0108,P006,Desk Lamp,Home & Kitchen,East,Online,3,32.0,0.05,Paid,91.2
+ORD00396,2025-12-02,C0194,P001,Wireless Mouse,Electronics,South,Wholesale,6,20.35,0.15,Paid,103.79
+ORD00397,2025-02-08,C0081,P004,Water Bottle,Home & Kitchen,East,Retail,1,12.6,0.15,Paid,10.71
+ORD00398,2025-04-11,C0220,P009,Backpack,Accessories,West,Retail,4,39.0,0.05,Paid,148.2
+ORD00399,2025-02-24,C0200,P010,Phone Stand,Accessories,East,Retail,2,12.0,0.15,Paid,20.4
+ORD00400,2025-01-10,C0228,P003,Usb-C Cable,Electronics,North,Retail,5,9.89,0.05,Pending,46.98
+ORD00401,2025-11-23,C0241,P001,Wireless Mouse,Electronics,East,Online,1,20.35,0.05,Paid,19.33
+ORD00402,2025-10-01,C0173,P007,Notebook,Stationery,West,Online,3,3.15,0.1,Paid,8.5
+ORD00403,2025-09-14,C0058,P002,Keyboard,Electronics,South,Online,3,29.99,0.1,Paid,80.97
+ORD00404,2025-04-15,C0133,P010,Phone Stand,Accessories,South,Online,4,10.8,0.0,Paid,43.2
+ORD00405,2025-03-09,C0197,P008,Pen Set,Stationery,East,Wholesale,2,6.59,0.15,Paid,11.2
+ORD00406,2025-07-07,C0199,P010,Phone Stand,Accessories,South,Online,4,13.2,0.15,Paid,44.88
+ORD00407,2025-04-26,C0109,P007,Notebook,Stationery,Central,Online,2,3.5,0.05,Paid,6.65
+ORD00408,2025-09-28,C0227,P009,Backpack,Accessories,Central,Online,2,39.0,0.05,Paid,74.1
+ORD00409,2025-01-24,C0024,P008,Pen Set,Stationery,South,Wholesale,1,5.99,0.0,Paid,5.99
+ORD00410,2025-10-06,C0109,P007,Notebook,Stationery,Central,Wholesale,1,3.5,0.15,Paid,2.98
+ORD00411,2025-02-23,C0070,P009,Backpack,Accessories,Central,Online,3,39.0,0.0,Paid,117.0
+ORD00412,2025-07-31,C0003,P007,Notebook,Stationery,East,Retail,2,3.85,0.1,Returned,6.93
+ORD00413,2025-08-27,C0169,P006,Desk Lamp,Home & Kitchen,Central,Online,3,32.0,0.0,Paid,96.0
+ORD00414,2025-07-25,C0185,P005,Coffee Mug,Home & Kitchen,East,Wholesale,3,9.5,0.1,Returned,25.65
+ORD00415,2025-08-29,C0016,P008,Pen Set,Stationery,East,Wholesale,4,6.59,0.0,Paid,26.36
+ORD00416,2025-05-19,C0224,P002,Keyboard,Electronics,South,Retail,4,26.99,0.0,Paid,107.96
+ORD00417,2025-12-23,C0102,P004,Water Bottle,Home & Kitchen,North,Online,3,14.0,0.0,Paid,42.0
+ORD00418,2025-04-14,C0015,P001,Wireless Mouse,Electronics,East,Retail,5,18.5,0.0,Paid,92.5
+ORD00419,2025-03-22,C0162,P010,Phone Stand,Accessories,East,Online,3,10.8,0.15,Paid,27.54
+ORD00420,2025-09-02,C0003,P006,Desk Lamp,Home & Kitchen,North,Wholesale,2,32.0,0.0,Paid,64.0
+ORD00421,2025-09-28,C0100,P007,Notebook,Stationery,West,Retail,2,3.15,0.0,Paid,6.3
+ORD00422,2025-10-16,C0014,P004,Water Bottle,Home & Kitchen,South,Online,1,14.0,0.1,Paid,12.6
+ORD00423,2025-06-17,C0083,P003,Usb-C Cable,Electronics,Central,Online,3,8.09,0.15,Paid,20.63
+ORD00424,2025-05-27,C0204,P006,Desk Lamp,Home & Kitchen,East,Wholesale,1,32.0,0.0,Paid,32.0
+ORD00425,2025-01-22,C0115,P004,Water Bottle,Home & Kitchen,North,Online,3,14.0,0.05,Paid,39.9
+ORD00426,2025-11-24,C0124,P007,Notebook,Stationery,North,Online,5,3.5,0.1,Paid,15.75
+ORD00427,2025-04-07,C0005,P005,Coffee Mug,Home & Kitchen,North,Retail,2,8.55,0.15,Paid,14.54
+ORD00428,2025-01-19,C0214,P001,Wireless Mouse,Electronics,Central,Wholesale,2,16.65,0.0,Paid,33.3
+ORD00429,2025-03-25,C0182,P007,Notebook,Stationery,East,Retail,5,3.85,0.15,Paid,16.36
+ORD00430,2025-12-27,C0057,P008,Pen Set,Stationery,South,Retail,1,5.99,0.15,Returned,5.09
+ORD00431,2025-11-14,C0169,P002,Keyboard,Electronics,Central,Retail,6,32.99,0.0,Paid,197.94
+ORD00432,2025-03-12,C0131,P001,Wireless Mouse,Electronics,South,Retail,2,18.5,0.0,Paid,37.0
+ORD00433,2025-06-15,C0022,P002,Keyboard,Electronics,South,Wholesale,2,29.99,0.05,Paid,56.98
+ORD00434,2025-05-28,C0108,P006,Desk Lamp,Home & Kitchen,East,Wholesale,1,28.8,0.0,Paid,28.8
+ORD00435,2025-09-23,C0073,P002,Keyboard,Electronics,North,Retail,3,29.99,0.0,Paid,89.97
+ORD00436,2025-03-24,C0154,P002,Keyboard,Electronics,North,Retail,4,26.99,0.15,Pending,91.77
+ORD00437,2025-09-05,C0022,P006,Desk Lamp,Home & Kitchen,West,Retail,5,35.2,0.0,Paid,176.0
+ORD00438,2025-01-07,C0049,P001,Wireless Mouse,Electronics,North,Wholesale,1,18.5,0.0,Paid,18.5
+ORD00439,2025-10-15,C0006,P009,Backpack,Accessories,North,Retail,4,39.0,0.0,Paid,156.0
+ORD00440,2025-12-07,C0127,P002,Keyboard,Electronics,North,Wholesale,1,29.99,0.1,Paid,26.99
+ORD00441,2025-09-05,C0092,P009,Backpack,Accessories,North,Wholesale,2,39.0,0.0,Paid,78.0
+ORD00442,2025-09-02,C0151,P002,Keyboard,Electronics,West,Wholesale,3,26.99,0.0,Paid,80.97
+ORD00443,2025-10-23,C0203,P005,Coffee Mug,Home & Kitchen,Central,Retail,1,9.5,0.05,Paid,9.02
+ORD00444,2025-04-04,C0048,P001,Wireless Mouse,Electronics,South,Retail,3,18.5,0.05,Paid,52.72
+ORD00445,2025-12-24,C0065,P008,Pen Set,Stationery,East,Retail,1,5.99,0.05,Paid,5.69
+ORD00446,2025-12-11,C0039,P001,Wireless Mouse,Electronics,North,Online,5,18.5,0.15,Paid,78.62
+ORD00447,2025-02-27,C0107,P008,Pen Set,Stationery,East,Retail,4,5.99,0.0,Paid,23.96
+ORD00448,2025-12-01,C0092,P002,Keyboard,Electronics,South,Retail,3,32.99,0.05,Paid,94.02
+ORD00449,2025-12-29,C0054,P004,Water Bottle,Home & Kitchen,West,Wholesale,3,15.4,0.0,Paid,46.2
+ORD00450,2025-04-12,C0038,P006,Desk Lamp,Home & Kitchen,Central,Online,3,28.8,0.15,Paid,73.44
+ORD00451,2025-04-19,C0047,P005,Coffee Mug,Home & Kitchen,West,Wholesale,4,9.5,0.05,Paid,36.1
+ORD00452,2025-10-10,C0056,P001,Wireless Mouse,Electronics,South,Wholesale,2,18.5,0.0,Paid,37.0
+ORD00453,2025-08-25,C0055,P010,Phone Stand,Accessories,Central,Retail,4,10.8,0.0,Paid,43.2
+ORD00454,2025-08-01,C0061,P010,Phone Stand,Accessories,North,Retail,5,10.8,0.05,Paid,51.3
+ORD00455,2025-03-28,C0209,P007,Notebook,Stationery,West,Wholesale,1,3.85,0.05,Paid,3.66
+ORD00456,2025-03-28,C0141,P006,Desk Lamp,Home & Kitchen,West,Wholesale,2,35.2,0.15,Paid,59.84
+ORD00457,2025-05-14,C0108,P008,Pen Set,Stationery,South,Retail,4,6.59,0.0,Paid,26.36
+ORD00458,2025-05-18,C0239,P010,Phone Stand,Accessories,West,Wholesale,5,12.0,0.1,Paid,54.0
+ORD00459,2025-04-28,C0143,P010,Phone Stand,Accessories,West,Wholesale,3,12.0,0.15,Paid,30.6
+ORD00460,2025-07-14,C0074,P001,Wireless Mouse,Electronics,South,Online,2,18.5,0.15,Paid,31.45
+ORD00461,2025-04-03,C0176,P003,Usb-C Cable,Electronics,Central,Online,2,8.09,0.15,Paid,13.75
+ORD00462,2025-01-17,C0071,P007,Notebook,Stationery,Central,Online,1,3.5,0.0,Pending,3.5
+ORD00463,2025-07-12,C0241,P007,Notebook,Stationery,North,Wholesale,4,3.85,0.0,Paid,15.4
+ORD00464,2025-10-09,C0124,P003,Usb-C Cable,Electronics,North,Retail,3,9.89,0.1,Paid,26.7
+ORD00465,2025-03-27,C0080,P008,Pen Set,Stationery,North,Wholesale,4,5.39,0.1,Paid,19.4
+ORD00466,2025-12-05,C0147,P009,Backpack,Accessories,South,Online,2,42.9,0.15,Paid,72.93
+ORD00467,2025-08-20,C0146,P005,Coffee Mug,Home & Kitchen,East,Retail,2,8.55,0.1,Paid,15.39
+ORD00468,2025-04-26,C0057,P008,Pen Set,Stationery,North,Online,6,5.99,0.0,Paid,35.94
+ORD00469,2025-05-03,C0234,P006,Desk Lamp,Home & Kitchen,Central,Wholesale,2,35.2,0.05,Paid,66.88
+ORD00470,2025-03-01,C0116,P008,Pen Set,Stationery,East,Retail,1,5.99,0.05,Pending,5.69
+ORD00471,2025-12-14,C0159,P002,Keyboard,Electronics,West,Retail,3,26.99,0.15,Paid,68.82
+ORD00472,2025-09-07,C0058,P009,Backpack,Accessories,Central,Online,3,35.1,0.0,Paid,105.3
+ORD00473,2025-01-29,C0059,P003,Usb-C Cable,Electronics,West,Online,3,8.99,0.1,Paid,24.27
+ORD00474,2025-10-04,C0064,P010,Phone Stand,Accessories,South,Retail,5,12.0,0.15,Paid,51.0
+ORD00475,2025-09-26,C0011,P010,Phone Stand,Accessories,East,Online,2,13.2,0.15,Paid,22.44
+ORD00476,2025-08-06,C0002,P010,Phone Stand,Accessories,South,Wholesale,2,10.8,0.0,Paid,21.6
+ORD00477,2025-08-27,C0195,P001,Wireless Mouse,Electronics,East,Retail,1,16.65,0.15,Paid,14.15
+ORD00478,2025-12-22,C0135,P005,Coffee Mug,Home & Kitchen,South,Wholesale,3,10.45,0.15,Paid,26.65
+ORD00479,2025-12-23,C0084,P004,Water Bottle,Home & Kitchen,West,Online,2,14.0,0.1,Paid,25.2
+ORD00480,2025-04-06,C0163,P005,Coffee Mug,Home & Kitchen,Central,Retail,1,10.45,0.0,Paid,10.45
+ORD00481,2025-08-20,C0157,P009,Backpack,Accessories,Central,Retail,5,39.0,0.0,Paid,195.0
+ORD00482,2025-10-03,C0140,P001,Wireless Mouse,Electronics,East,Online,3,18.5,0.05,Paid,52.72
+ORD00483,2025-06-12,C0095,P010,Phone Stand,Accessories,Central,Online,1,12.0,0.0,Returned,12.0
+ORD00484,2025-10-31,C0245,P005,Coffee Mug,Home & Kitchen,East,Retail,4,9.5,0.0,Paid,38.0
+ORD00485,2025-12-21,C0003,P004,Water Bottle,Home & Kitchen,Central,Online,1,14.0,0.15,Paid,11.9
+ORD00486,2025-01-19,C0171,P009,Backpack,Accessories,South,Retail,1,42.9,0.15,Paid,36.46
+ORD00487,2025-04-20,C0226,P004,Water Bottle,Home & Kitchen,West,Online,3,14.0,0.05,Paid,39.9
+ORD00488,2025-09-03,C0113,P005,Coffee Mug,Home & Kitchen,South,Retail,6,9.5,0.0,Paid,57.0
+ORD00489,2025-03-16,C0021,P002,Keyboard,Electronics,West,Online,2,29.99,0.0,Paid,59.98
+ORD00490,2025-12-05,C0065,P009,Backpack,Accessories,West,Online,3,39.0,0.1,Paid,105.3
+ORD00491,2025-05-22,C0178,P002,Keyboard,Electronics,West,Retail,3,32.99,0.0,Paid,98.97
+ORD00492,2025-06-05,C0184,P008,Pen Set,Stationery,South,Retail,4,5.99,0.15,Paid,20.37
+ORD00493,2025-10-19,C0182,P005,Coffee Mug,Home & Kitchen,South,Wholesale,4,9.5,0.1,Paid,34.2
+ORD00494,2025-10-23,C0218,P006,Desk Lamp,Home & Kitchen,North,Wholesale,3,35.2,0.05,Paid,100.32
+ORD00495,2025-08-03,C0088,P008,Pen Set,Stationery,North,Wholesale,1,6.59,0.05,Paid,6.26
+ORD00496,2025-09-21,C0207,P010,Phone Stand,Accessories,Central,Retail,3,10.8,0.1,Paid,29.16
+ORD00497,2025-09-30,C0064,P005,Coffee Mug,Home & Kitchen,South,Retail,6,8.55,0.15,Paid,43.6
+ORD00498,2025-02-27,C0034,P002,Keyboard,Electronics,East,Retail,1,29.99,0.0,Paid,29.99
+ORD00499,2025-05-06,C0249,P005,Coffee Mug,Home & Kitchen,West,Wholesale,2,10.45,0.05,Paid,19.85
+ORD00500,2025-05-18,C0039,P008,Pen Set,Stationery,West,Online,1,5.99,0.1,Paid,5.39
+ORD00501,2025-08-11,C0082,P004,Water Bottle,Home & Kitchen,South,Wholesale,1,14.0,0.05,Paid,13.3
+ORD00502,2025-05-08,C0238,P005,Coffee Mug,Home & Kitchen,East,Retail,2,9.5,0.0,Paid,19.0
+ORD00503,2025-06-30,C0184,P010,Phone Stand,Accessories,South,Online,4,12.0,0.15,Paid,40.8
+ORD00504,2025-04-16,C0015,P002,Keyboard,Electronics,Central,Online,3,26.99,0.0,Pending,80.97
+ORD00505,2025-11-29,C0208,P010,Phone Stand,Accessories,North,Wholesale,1,12.0,0.1,Paid,10.8
+ORD00506,2025-08-15,C0048,P003,Usb-C Cable,Electronics,South,Wholesale,3,8.09,0.1,Paid,21.84
+ORD00507,2025-08-17,C0134,P008,Pen Set,Stationery,East,Online,1,5.39,0.0,Paid,5.39
+ORD00508,2025-11-29,C0160,P006,Desk Lamp,Home & Kitchen,East,Retail,1,28.8,0.1,Paid,25.92
+ORD00509,2025-09-03,C0226,P003,Usb-C Cable,Electronics,Central,Retail,1,9.89,0.0,Paid,9.89
+ORD00510,2025-03-17,C0177,P003,Usb-C Cable,Electronics,East,Wholesale,5,8.99,0.15,Paid,38.21
+ORD00511,2025-10-14,C0213,P004,Water Bottle,Home & Kitchen,South,Wholesale,3,12.6,0.1,Paid,34.02
+ORD00512,2025-07-24,C0081,P010,Phone Stand,Accessories,West,Online,4,12.0,0.0,Paid,48.0
+ORD00513,2025-08-07,C0109,P001,Wireless Mouse,Electronics,East,Retail,2,18.5,0.05,Paid,35.15
+ORD00514,2025-07-08,C0016,P005,Coffee Mug,Home & Kitchen,South,Retail,2,8.55,0.0,Paid,17.1
+ORD00515,2025-08-09,C0238,P007,Notebook,Stationery,South,Online,5,3.5,0.05,Paid,16.62
+ORD00516,2025-04-26,C0143,P005,Coffee Mug,Home & Kitchen,North,Retail,1,8.55,0.1,Paid,7.7
+ORD00517,2025-11-09,C0052,P007,Notebook,Stationery,North,Retail,3,3.15,0.0,Paid,9.45
+ORD00518,2025-08-25,C0206,P002,Keyboard,Electronics,North,Online,1,29.99,0.05,Paid,28.49
+ORD00519,2025-07-09,C0115,P001,Wireless Mouse,Electronics,East,Wholesale,3,18.5,0.05,Paid,52.72
+ORD00520,2025-08-01,C0085,P001,Wireless Mouse,Electronics,South,Retail,1,20.35,0.15,Paid,17.3
+ORD00521,2025-08-15,C0115,P003,Usb-C Cable,Electronics,East,Online,2,8.09,0.15,Returned,13.75
+ORD00522,2025-09-30,C0006,P008,Pen Set,Stationery,East,Retail,5,5.99,0.1,Paid,26.96
+ORD00523,2025-03-09,C0214,P007,Notebook,Stationery,South,Online,3,3.5,0.05,Paid,9.98
+ORD00524,2025-04-15,C0228,P004,Water Bottle,Home & Kitchen,West,Retail,3,12.6,0.05,Paid,35.91
+ORD00525,2025-10-11,C0129,P003,Usb-C Cable,Electronics,South,Retail,1,8.99,0.0,Pending,8.99
+ORD00526,2025-05-17,C0111,P008,Pen Set,Stationery,West,Wholesale,5,5.99,0.15,Paid,25.46
+ORD00527,2025-03-14,C0026,P002,Keyboard,Electronics,West,Retail,1,29.99,0.05,Pending,28.49
+ORD00528,2025-04-23,C0015,P005,Coffee Mug,Home & Kitchen,East,Online,1,9.5,0.15,Paid,8.07
+ORD00529,2025-12-06,C0140,P002,Keyboard,Electronics,West,Wholesale,4,29.99,0.0,Paid,119.96
+ORD00530,2025-05-29,Unknown,P002,Keyboard,Electronics,West,Online,1,29.99,0.1,Paid,26.99
+ORD00531,2025-05-23,C0250,P001,Wireless Mouse,Electronics,South,Retail,1,20.35,0.1,Paid,18.32
+ORD00532,2025-03-11,C0113,P009,Backpack,Accessories,East,Wholesale,1,35.1,0.1,Paid,31.59
+ORD00533,2025-02-09,C0242,P005,Coffee Mug,Home & Kitchen,South,Online,4,9.5,0.1,Paid,34.2
+ORD00534,2025-08-25,C0181,P007,Notebook,Stationery,Central,Wholesale,1,3.85,0.15,Paid,3.27
+ORD00535,2025-12-26,C0188,P005,Coffee Mug,Home & Kitchen,East,Retail,1,9.5,0.05,Paid,9.02
+ORD00536,2025-08-08,C0122,P007,Notebook,Stationery,North,Wholesale,1,3.5,0.0,Paid,3.5
+ORD00537,2025-12-11,C0076,P002,Keyboard,Electronics,North,Wholesale,1,29.99,0.15,Paid,25.49
+ORD00538,2025-07-01,C0170,P001,Wireless Mouse,Electronics,Central,Wholesale,1,18.5,0.0,Paid,18.5
+ORD00539,2025-01-17,C0246,P003,Usb-C Cable,Electronics,South,Online,2,8.09,0.0,Paid,16.18
+ORD00540,2025-05-23,C0054,P006,Desk Lamp,Home & Kitchen,Central,Wholesale,3,35.2,0.15,Paid,89.76
+ORD00541,2025-01-06,C0197,P005,Coffee Mug,Home & Kitchen,South,Online,1,9.5,0.0,Paid,9.5
+ORD00542,2025-08-30,C0146,P005,Coffee Mug,Home & Kitchen,West,Online,2,9.5,0.0,Paid,19.0
+ORD00543,2025-03-04,C0235,P007,Notebook,Stationery,West,Wholesale,2,3.5,0.0,Paid,7.0
+ORD00544,2025-02-13,C0104,P004,Water Bottle,Home & Kitchen,Central,Online,3,14.0,0.0,Pending,42.0
+ORD00545,2025-05-21,C0198,P002,Keyboard,Electronics,South,Retail,1,29.99,0.15,Paid,25.49
+ORD00546,2025-07-09,C0132,P004,Water Bottle,Home & Kitchen,Central,Retail,3,14.0,0.1,Paid,37.8
+ORD00547,2025-06-08,C0201,P002,Keyboard,Electronics,Central,Retail,3,29.99,0.1,Pending,80.97
+ORD00548,2025-10-13,C0202,P010,Phone Stand,Accessories,South,Retail,2,12.0,0.15,Paid,20.4
+ORD00549,2025-06-22,C0151,P007,Notebook,Stationery,Central,Retail,3,3.5,0.0,Paid,10.5
+ORD00550,2025-05-26,C0015,P004,Water Bottle,Home & Kitchen,South,Online,4,14.0,0.15,Pending,47.6
+ORD00551,2025-11-19,C0106,P006,Desk Lamp,Home & Kitchen,East,Wholesale,2,32.0,0.0,Paid,64.0
+ORD00552,2025-08-02,C0248,P004,Water Bottle,Home & Kitchen,East,Retail,1,14.0,0.0,Paid,14.0
+ORD00553,2025-01-03,C0137,P007,Notebook,Stationery,West,Wholesale,1,3.5,0.0,Paid,3.5
+ORD00554,2025-03-24,C0125,P009,Backpack,Accessories,Central,Wholesale,1,39.0,0.1,Paid,35.1
+ORD00555,2025-09-05,C0112,P009,Backpack,Accessories,North,Retail,1,42.9,0.0,Paid,42.9
+ORD00556,2025-01-25,C0078,P010,Phone Stand,Accessories,East,Retail,2,10.8,0.0,Paid,21.6
+ORD00557,2025-07-28,C0192,P005,Coffee Mug,Home & Kitchen,South,Online,4,10.45,0.0,Pending,41.8
+ORD00558,2025-07-06,C0090,P001,Wireless Mouse,Electronics,North,Wholesale,1,18.5,0.0,Paid,18.5
+ORD00559,2025-11-11,C0155,P004,Water Bottle,Home & Kitchen,East,Wholesale,6,14.0,0.1,Paid,75.6
+ORD00560,2025-10-19,C0213,P001,Wireless Mouse,Electronics,Central,Retail,1,16.65,0.1,Paid,14.98
+ORD00561,2025-03-12,C0237,P005,Coffee Mug,Home & Kitchen,West,Online,1,9.5,0.15,Paid,8.07
+ORD00562,2025-10-02,C0205,P004,Water Bottle,Home & Kitchen,South,Online,3,14.0,0.15,Paid,35.7
+ORD00563,2025-11-22,C0063,P004,Water Bottle,Home & Kitchen,West,Retail,2,12.6,0.0,Paid,25.2
+ORD00564,2025-02-03,C0141,P004,Water Bottle,Home & Kitchen,East,Retail,3,14.0,0.15,Paid,35.7
+ORD00565,2025-11-25,C0231,P004,Water Bottle,Home & Kitchen,East,Wholesale,5,14.0,0.1,Paid,63.0
+ORD00566,2025-02-19,C0082,P009,Backpack,Accessories,Central,Wholesale,1,39.0,0.05,Paid,37.05
+ORD00567,2025-10-17,C0077,P010,Phone Stand,Accessories,South,Online,1,12.0,0.0,Paid,12.0
+ORD00568,2025-12-07,C0189,P004,Water Bottle,Home & Kitchen,East,Wholesale,6,14.0,0.15,Paid,71.4
+ORD00569,2025-11-12,C0216,P004,Water Bottle,Home & Kitchen,North,Retail,2,14.0,0.15,Paid,23.8
+ORD00570,2025-01-04,C0071,P008,Pen Set,Stationery,South,Wholesale,4,6.59,0.0,Paid,26.36
+ORD00571,2025-11-17,C0047,P001,Wireless Mouse,Electronics,West,Online,5,18.5,0.0,Paid,92.5
+ORD00572,2025-01-19,C0154,P010,Phone Stand,Accessories,East,Retail,4,12.0,0.05,Returned,45.6
+ORD00573,2025-10-10,C0113,P003,Usb-C Cable,Electronics,South,Online,2,8.99,0.0,Paid,17.98
+ORD00574,2025-04-06,C0125,P004,Water Bottle,Home & Kitchen,South,Retail,1,12.6,0.0,Paid,12.6
+ORD00575,2025-09-03,C0208,P009,Backpack,Accessories,Central,Retail,3,42.9,0.0,Paid,128.7
+ORD00576,2025-03-30,C0066,P009,Backpack,Accessories,West,Online,6,39.0,0.1,Paid,210.6
+ORD00577,2025-06-25,C0020,P010,Phone Stand,Accessories,West,Retail,1,12.0,0.0,Paid,12.0
+ORD00578,2025-06-08,C0057,P004,Water Bottle,Home & Kitchen,South,Online,1,14.0,0.1,Paid,12.6
+ORD00579,2025-04-20,C0078,P004,Water Bottle,Home & Kitchen,Central,Retail,3,15.4,0.0,Pending,46.2
+ORD00580,2025-06-22,C0164,P006,Desk Lamp,Home & Kitchen,Central,Online,1,32.0,0.0,Paid,32.0
+ORD00581,2025-05-31,C0224,P004,Water Bottle,Home & Kitchen,Central,Wholesale,5,14.0,0.05,Pending,66.5
+ORD00582,2025-12-03,C0237,P005,Coffee Mug,Home & Kitchen,Central,Wholesale,3,9.5,0.1,Pending,25.65
+ORD00583,2025-09-18,C0109,P006,Desk Lamp,Home & Kitchen,East,Wholesale,5,32.0,0.05,Paid,152.0
+ORD00584,2025-09-30,C0220,P001,Wireless Mouse,Electronics,East,Retail,1,18.5,0.15,Pending,15.72
+ORD00585,2025-11-22,C0153,P003,Usb-C Cable,Electronics,South,Online,5,9.89,0.15,Paid,42.03
+ORD00586,2025-07-31,C0172,P009,Backpack,Accessories,East,Wholesale,2,35.1,0.05,Paid,66.69
+ORD00587,2025-02-15,C0195,P010,Phone Stand,Accessories,North,Wholesale,1,12.0,0.0,Paid,12.0
+ORD00588,2025-12-06,C0070,P001,Wireless Mouse,Electronics,Central,Wholesale,2,20.35,0.0,Paid,40.7
+ORD00589,2025-07-23,C0212,P003,Usb-C Cable,Electronics,Central,Online,3,8.99,0.1,Paid,24.27
+ORD00590,2025-06-20,C0141,P003,Usb-C Cable,Electronics,Central,Online,3,9.89,0.1,Paid,26.7
+ORD00591,2025-07-30,C0200,P005,Coffee Mug,Home & Kitchen,West,Retail,4,9.5,0.0,Paid,38.0
+ORD00592,2025-05-17,C0020,P010,Phone Stand,Accessories,East,Wholesale,2,13.2,0.05,Paid,25.08
+ORD00593,2025-02-11,C0155,P007,Notebook,Stationery,East,Retail,1,3.5,0.0,Paid,3.5
+ORD00594,2025-08-08,C0065,P006,Desk Lamp,Home & Kitchen,East,Wholesale,1,28.8,0.1,Paid,25.92
+ORD00595,2025-11-20,C0153,P008,Pen Set,Stationery,West,Retail,1,6.59,0.1,Paid,5.93
+ORD00596,2025-03-29,C0208,P005,Coffee Mug,Home & Kitchen,North,Online,2,10.45,0.0,Paid,20.9
+ORD00597,2025-03-16,C0224,P006,Desk Lamp,Home & Kitchen,North,Wholesale,2,32.0,0.0,Paid,64.0
+ORD00598,2025-10-06,C0242,P006,Desk Lamp,Home & Kitchen,West,Wholesale,3,35.2,0.0,Paid,105.6
+ORD00599,2025-06-13,C0014,P006,Desk Lamp,Home & Kitchen,East,Retail,2,28.8,0.1,Returned,51.84
+ORD00600,2025-12-24,C0106,P004,Water Bottle,Home & Kitchen,East,Wholesale,2,12.6,0.15,Paid,21.42
+ORD00601,2025-01-07,C0022,P004,Unknown,Home & Kitchen,North,Retail,2,12.6,0.0,Paid,25.2
+ORD00602,2025-11-02,C0230,P010,Unknown,Accessories,East,Online,1,13.2,0.0,Paid,13.2
+ORD00603,2025-08-06,C0004,P002,Keyboard,Electronics,North,Wholesale,1,29.99,0.0,Paid,29.99
+ORD00604,2025-10-19,C0178,P003,Usb-C Cable,Electronics,West,Wholesale,1,8.99,0.05,Paid,8.54
+ORD00605,2025-01-16,C0099,P009,Backpack,Accessories,East,Wholesale,2,39.0,0.1,Paid,70.2
+ORD00606,2025-02-08,C0233,P007,Notebook,Stationery,West,Retail,5,3.5,0.05,Paid,16.62
+ORD00607,2025-09-12,C0199,P004,Water Bottle,Home & Kitchen,Central,Online,4,15.4,0.0,Returned,61.6
+ORD00608,2025-07-19,C0152,P010,Phone Stand,Accessories,East,Online,1,12.0,0.0,Paid,12.0
+ORD00609,2025-02-02,C0202,P005,Coffee Mug,Home & Kitchen,Central,Retail,1,9.5,0.05,Paid,9.02
+ORD00610,2025-06-10,C0235,P006,Desk Lamp,Home & Kitchen,Central,Wholesale,1,35.2,0.0,Paid,35.2
+ORD00611,2025-09-16,C0135,P005,Coffee Mug,Home & Kitchen,East,Retail,1,9.5,0.1,Paid,8.55
+ORD00612,2025-04-05,C0122,P010,Phone Stand,Accessories,East,Wholesale,2,12.0,0.0,Paid,24.0
+ORD00613,2025-06-21,C0127,P002,Keyboard,Electronics,South,Online,4,29.99,0.0,Paid,119.96
+ORD00614,2025-06-28,C0119,P007,Notebook,Stationery,North,Online,3,3.5,0.0,Paid,10.5
+ORD00615,2025-02-22,C0224,P005,Coffee Mug,Home & Kitchen,East,Retail,3,9.5,0.05,Paid,27.08
+ORD00616,2025-12-05,C0010,P007,Notebook,Stationery,West,Online,2,3.5,0.05,Paid,6.65
+ORD00617,2025-03-08,C0136,P006,Desk Lamp,Home & Kitchen,South,Wholesale,2,32.0,0.1,Paid,57.6
+ORD00618,2025-07-14,C0240,P003,Usb-C Cable,Electronics,North,Retail,1,9.89,0.15,Paid,8.41
+ORD00619,2025-10-05,C0152,P007,Notebook,Stationery,North,Online,1,3.5,0.1,Paid,3.15
+ORD00620,2025-11-02,C0012,P008,Pen Set,Stationery,North,Online,2,5.39,0.1,Paid,9.7
+ORD00621,2025-05-14,C0239,P009,Backpack,Accessories,Central,Wholesale,1,39.0,0.0,Paid,39.0
+ORD00622,2025-04-02,C0179,P002,Keyboard,Electronics,East,Wholesale,3,26.99,0.0,Paid,80.97
+ORD00623,2025-10-29,C0249,P004,Water Bottle,Home & Kitchen,South,Wholesale,3,14.0,0.0,Paid,42.0
+ORD00624,2025-09-26,C0197,P008,Pen Set,Stationery,North,Retail,2,6.59,0.0,Paid,13.18
+ORD00625,2025-06-24,C0063,P002,Keyboard,Electronics,West,Wholesale,3,32.99,0.15,Paid,84.12
+ORD00626,2025-02-04,C0231,P009,Backpack,Accessories,Central,Retail,3,39.0,0.15,Paid,99.45
+ORD00627,2025-08-02,C0151,P009,Backpack,Accessories,East,Retail,3,39.0,0.1,Paid,105.3
+ORD00628,2025-06-29,C0126,P001,Wireless Mouse,Electronics,North,Online,4,18.5,0.0,Pending,74.0
+ORD00629,2025-05-06,C0087,P003,Usb-C Cable,Electronics,West,Retail,2,9.89,0.1,Paid,17.8
+ORD00630,2025-10-09,C0232,P008,Pen Set,Stationery,Central,Online,1,6.59,0.0,Paid,6.59
+ORD00631,2025-12-29,C0151,P007,Notebook,Stationery,Central,Wholesale,2,3.5,0.0,Paid,7.0
+ORD00632,2025-10-28,C0172,P001,Wireless Mouse,Electronics,South,Wholesale,3,18.5,0.05,Paid,52.72
+ORD00633,2025-05-14,C0091,P002,Keyboard,Electronics,North,Online,1,29.99,0.15,Paid,25.49
+ORD00634,2025-03-18,C0177,P005,Coffee Mug,Home & Kitchen,West,Online,3,10.45,0.15,Paid,26.65
+ORD00635,2025-10-24,C0134,P009,Backpack,Accessories,East,Online,1,39.0,0.15,Paid,33.15
+ORD00636,2025-12-21,C0225,P002,Keyboard,Electronics,East,Retail,5,32.99,0.0,Paid,164.95
+ORD00637,2025-06-02,C0173,P008,Pen Set,Stationery,North,Retail,2,5.39,0.05,Paid,10.24
+ORD00638,2025-01-25,C0016,P002,Keyboard,Electronics,East,Online,3,29.99,0.0,Paid,89.97
+ORD00639,2025-12-26,C0183,P001,Wireless Mouse,Electronics,South,Retail,1,18.5,0.0,Paid,18.5
+ORD00640,2025-02-17,C0235,P006,Desk Lamp,Home & Kitchen,South,Retail,3,28.8,0.0,Paid,86.4
+ORD00641,2025-01-15,C0004,P008,Pen Set,Stationery,North,Online,2,5.39,0.0,Paid,10.78
+ORD00642,2025-11-04,C0069,P001,Wireless Mouse,Electronics,Central,Wholesale,1,18.5,0.0,Pending,18.5
+ORD00643,2025-07-08,C0095,P004,Water Bottle,Home & Kitchen,North,Wholesale,6,14.0,0.0,Paid,84.0
+ORD00644,2025-06-13,C0120,P003,Usb-C Cable,Electronics,Central,Online,5,8.99,0.0,Pending,44.95
+ORD00645,2025-09-03,C0056,P009,Backpack,Accessories,West,Wholesale,4,39.0,0.15,Pending,132.6
+ORD00646,2025-10-14,C0178,P010,Phone Stand,Accessories,West,Wholesale,4,10.8,0.0,Paid,43.2
+ORD00647,2025-04-16,C0119,P009,Backpack,Accessories,East,Retail,3,39.0,0.05,Paid,111.15
+ORD00648,2025-08-02,C0059,P006,Desk Lamp,Home & Kitchen,West,Wholesale,2,35.2,0.0,Paid,70.4
+ORD00649,2025-07-02,C0014,P009,Backpack,Accessories,North,Wholesale,2,39.0,0.1,Paid,70.2
+ORD00650,2025-03-13,C0210,P003,Usb-C Cable,Electronics,West,Wholesale,4,8.99,0.0,Paid,35.96
+ORD00651,2025-02-05,C0153,P007,Notebook,Stationery,South,Wholesale,4,3.5,0.15,Paid,11.9
+ORD00652,2025-01-26,C0127,P007,Notebook,Stationery,East,Retail,2,3.5,0.0,Paid,7.0
+ORD00653,2025-03-31,C0176,P006,Desk Lamp,Home & Kitchen,Central,Retail,1,32.0,0.05,Paid,30.4
+ORD00654,2025-11-23,C0137,P004,Water Bottle,Home & Kitchen,Central,Online,2,14.0,0.15,Paid,23.8
+ORD00655,2025-09-03,C0237,P008,Pen Set,Stationery,East,Online,3,5.99,0.05,Paid,17.07
+ORD00656,2025-05-03,C0075,P007,Notebook,Stationery,South,Online,2,3.15,0.0,Paid,6.3
+ORD00657,2025-07-28,C0227,P004,Water Bottle,Home & Kitchen,Central,Wholesale,3,14.0,0.1,Pending,37.8
+ORD00658,2025-11-13,C0159,P003,Usb-C Cable,Electronics,North,Wholesale,4,9.89,0.0,Paid,39.56
+ORD00659,2025-09-28,C0050,P002,Keyboard,Electronics,West,Wholesale,1,29.99,0.05,Paid,28.49
+ORD00660,2025-09-13,C0222,P009,Backpack,Accessories,West,Online,1,42.9,0.15,Returned,36.46
+ORD00661,2025-07-11,C0153,P009,Backpack,Accessories,East,Retail,1,39.0,0.0,Paid,39.0
+ORD00662,2025-12-06,C0085,P009,Backpack,Accessories,Central,Online,3,42.9,0.05,Pending,122.26
+ORD00663,2025-09-30,C0080,P002,Keyboard,Electronics,South,Wholesale,3,26.99,0.0,Pending,80.97
+ORD00664,2025-11-21,C0069,P007,Notebook,Stationery,West,Wholesale,2,3.15,0.0,Paid,6.3
+ORD00665,2025-11-18,C0009,P009,Backpack,Accessories,East,Retail,2,35.1,0.0,Paid,70.2
+ORD00666,2025-01-18,C0071,P006,Desk Lamp,Home & Kitchen,North,Wholesale,3,28.8,0.0,Paid,86.4
+ORD00667,2025-10-10,C0171,P004,Water Bottle,Home & Kitchen,East,Online,2,14.0,0.1,Paid,25.2
+ORD00668,2025-03-28,C0114,P007,Notebook,Stationery,South,Online,1,3.5,0.15,Paid,2.98
+ORD00669,2025-06-20,C0039,P006,Desk Lamp,Home & Kitchen,Central,Retail,2,35.2,0.0,Paid,70.4
+ORD00670,2025-12-20,C0058,P007,Notebook,Stationery,West,Wholesale,3,3.5,0.0,Returned,10.5
+ORD00671,2025-07-12,C0068,P008,Pen Set,Stationery,North,Retail,1,5.99,0.05,Paid,5.69
+ORD00672,2025-11-28,C0042,P010,Phone Stand,Accessories,East,Wholesale,2,12.0,0.1,Paid,21.6
+ORD00673,2025-01-24,C0128,P006,Desk Lamp,Home & Kitchen,East,Retail,6,28.8,0.0,Paid,172.8
+ORD00674,2025-01-22,C0203,P003,Usb-C Cable,Electronics,West,Retail,2,9.89,0.15,Paid,16.81
+ORD00675,2025-09-04,C0122,P010,Phone Stand,Accessories,North,Retail,1,12.0,0.0,Paid,12.0
+ORD00676,2025-02-26,C0172,P008,Pen Set,Stationery,South,Wholesale,1,5.99,0.0,Paid,5.99
+ORD00677,2025-11-17,C0179,P004,Water Bottle,Home & Kitchen,North,Wholesale,4,15.4,0.15,Paid,52.36
+ORD00678,2025-03-06,C0100,P006,Desk Lamp,Home & Kitchen,South,Wholesale,1,32.0,0.0,Paid,32.0
+ORD00679,2025-11-23,C0108,P007,Notebook,Stationery,South,Retail,6,3.85,0.15,Paid,19.64
+ORD00680,2025-01-10,C0178,P007,Notebook,Stationery,Central,Online,3,3.5,0.15,Paid,8.92
+ORD00681,2025-05-09,C0182,P006,Desk Lamp,Home & Kitchen,Central,Retail,3,32.0,0.05,Paid,91.2
+ORD00682,2025-12-01,C0044,P001,Wireless Mouse,Electronics,East,Retail,1,18.5,0.0,Paid,18.5
+ORD00683,2025-03-10,C0061,P007,Notebook,Stationery,South,Wholesale,2,3.15,0.0,Paid,6.3
+ORD00684,2025-06-03,C0035,P007,Notebook,Stationery,East,Wholesale,3,3.85,0.15,Paid,9.82
+ORD00685,2025-11-10,C0032,P009,Backpack,Accessories,South,Wholesale,2,39.0,0.0,Paid,78.0
+ORD00686,2025-03-12,C0090,P004,Water Bottle,Home & Kitchen,South,Retail,3,14.0,0.1,Paid,37.8
+ORD00687,2025-07-10,C0239,P001,Wireless Mouse,Electronics,South,Wholesale,2,18.5,0.1,Paid,33.3
+ORD00688,2025-10-11,C0209,P009,Backpack,Accessories,East,Retail,2,39.0,0.0,Paid,78.0
+ORD00689,2025-09-28,C0089,P004,Water Bottle,Home & Kitchen,West,Retail,2,15.4,0.0,Paid,30.8
+ORD00690,2025-04-27,C0166,P010,Phone Stand,Accessories,North,Online,3,12.0,0.0,Paid,36.0
+ORD00691,2025-11-14,C0216,P005,Coffee Mug,Home & Kitchen,North,Online,4,8.55,0.0,Paid,34.2
+ORD00692,2025-05-29,C0146,P008,Pen Set,Stationery,Central,Retail,3,6.59,0.15,Paid,16.8
+ORD00693,2025-02-14,C0082,P010,Phone Stand,Accessories,North,Online,1,13.2,0.0,Paid,13.2
+ORD00694,2025-02-16,C0107,P004,Water Bottle,Home & Kitchen,West,Online,6,14.0,0.15,Paid,71.4
+ORD00695,2025-01-26,C0217,P005,Coffee Mug,Home & Kitchen,South,Retail,5,9.5,0.1,Paid,42.75
+ORD00696,2025-10-25,C0019,P005,Coffee Mug,Home & Kitchen,North,Online,1,8.55,0.1,Paid,7.7
+ORD00697,2025-12-21,C0200,P003,Usb-C Cable,Electronics,West,Online,2,8.99,0.1,Paid,16.18
+ORD00698,2025-01-25,C0010,P006,Desk Lamp,Home & Kitchen,South,Online,2,28.8,0.1,Paid,51.84
+ORD00699,2025-11-30,C0043,P004,Water Bottle,Home & Kitchen,South,Retail,1,12.6,0.0,Paid,12.6
+ORD00700,2025-03-09,C0154,P004,Water Bottle,Home & Kitchen,East,Retail,1,14.0,0.1,Paid,12.6
+ORD00701,2025-03-19,C0216,P010,Phone Stand,Accessories,South,Retail,2,13.2,0.15,Paid,22.44
+ORD00702,2025-03-28,C0079,P004,Water Bottle,Home & Kitchen,Central,Wholesale,1,14.0,0.0,Paid,14.0
+ORD00703,2025-02-15,C0131,P002,Keyboard,Electronics,West,Retail,1,29.99,0.1,Paid,26.99
+ORD00704,2025-08-26,C0134,P003,Usb-C Cable,Electronics,Central,Retail,2,9.89,0.0,Paid,19.78
+ORD00705,2025-03-12,C0224,P006,Desk Lamp,Home & Kitchen,East,Retail,3,32.0,0.1,Paid,86.4
+ORD00706,2025-03-10,C0011,P005,Coffee Mug,Home & Kitchen,East,Retail,4,9.5,0.15,Paid,32.3
+ORD00707,2025-04-03,C0198,P005,Coffee Mug,Home & Kitchen,North,Retail,1,9.5,0.15,Paid,8.07
+ORD00708,2025-02-04,C0119,P009,Backpack,Accessories,South,Retail,3,39.0,0.1,Paid,105.3
+ORD00709,2025-05-25,C0195,P002,Keyboard,Electronics,East,Online,1,29.99,0.1,Paid,26.99
+ORD00710,2025-03-26,C0214,P010,Phone Stand,Accessories,North,Retail,1,12.0,0.15,Paid,10.2
+ORD00711,2025-11-03,C0011,P001,Wireless Mouse,Electronics,North,Wholesale,3,20.35,0.1,Paid,54.95
+ORD00712,2025-11-05,C0228,P008,Pen Set,Stationery,South,Online,1,5.99,0.1,Paid,5.39
+ORD00713,2025-09-10,C0014,P004,Water Bottle,Home & Kitchen,South,Online,1,14.0,0.15,Paid,11.9
+ORD00714,2025-05-09,C0154,P007,Notebook,Stationery,Central,Retail,5,3.15,0.1,Paid,14.18
+ORD00715,2025-08-30,C0038,P010,Phone Stand,Accessories,East,Retail,1,12.0,0.15,Paid,10.2
+ORD00716,2025-01-18,C0184,P005,Coffee Mug,Home & Kitchen,West,Online,2,8.55,0.1,Paid,15.39
+ORD00717,2025-06-29,C0170,P010,Phone Stand,Accessories,South,Retail,1,10.8,0.0,Paid,10.8
+ORD00718,2025-10-14,C0064,P002,Keyboard,Electronics,North,Online,2,32.99,0.0,Paid,65.98
+ORD00719,2025-10-18,C0179,P001,Wireless Mouse,Electronics,South,Online,2,18.5,0.0,Paid,37.0
+ORD00720,2025-11-05,C0138,P008,Pen Set,Stationery,West,Online,3,5.99,0.05,Paid,17.07
+ORD00721,2025-10-23,C0089,P010,Phone Stand,Accessories,West,Retail,4,13.2,0.05,Paid,50.16
+ORD00722,2025-11-06,C0208,P003,Usb-C Cable,Electronics,North,Retail,1,8.99,0.15,Paid,7.64
+ORD00723,2025-07-01,C0013,P002,Keyboard,Electronics,East,Online,5,32.99,0.05,Paid,156.7
+ORD00724,2025-04-18,C0156,P010,Phone Stand,Accessories,South,Online,2,12.0,0.15,Paid,20.4
+ORD00725,2025-03-29,C0204,P002,Keyboard,Electronics,West,Online,1,29.99,0.15,Paid,25.49
+ORD00726,2025-06-30,C0110,P010,Phone Stand,Accessories,South,Wholesale,3,10.8,0.0,Paid,32.4
+ORD00727,2025-09-12,C0143,P007,Notebook,Stationery,West,Online,4,3.5,0.0,Paid,14.0
+ORD00728,2025-12-07,C0240,P010,Phone Stand,Accessories,Central,Online,5,13.2,0.0,Returned,66.0
+ORD00729,2025-05-24,C0222,P008,Pen Set,Stationery,Central,Wholesale,1,5.99,0.1,Paid,5.39
+ORD00730,2025-03-31,C0101,P005,Coffee Mug,Home & Kitchen,North,Online,2,9.5,0.1,Paid,17.1
+ORD00731,2025-07-16,C0226,P004,Water Bottle,Home & Kitchen,South,Online,2,14.0,0.0,Paid,28.0
+ORD00732,2025-11-20,C0181,P010,Phone Stand,Accessories,North,Wholesale,2,12.0,0.0,Paid,24.0
+ORD00733,2025-05-23,C0166,P003,Usb-C Cable,Electronics,Central,Online,1,8.09,0.05,Paid,7.69
+ORD00734,2025-12-17,C0146,P010,Phone Stand,Accessories,West,Online,2,12.0,0.1,Paid,21.6
+ORD00735,2025-11-05,C0146,P005,Coffee Mug,Home & Kitchen,East,Wholesale,2,10.45,0.0,Paid,20.9
+ORD00736,2025-09-12,C0173,P009,Backpack,Accessories,South,Wholesale,3,42.9,0.1,Paid,115.83
+ORD00737,2025-01-01,C0167,P004,Water Bottle,Home & Kitchen,South,Online,2,14.0,0.05,Paid,26.6
+ORD00738,2025-02-18,C0190,P003,Usb-C Cable,Electronics,West,Online,3,8.99,0.05,Paid,25.62
+ORD00739,2025-08-20,C0247,P007,Notebook,Stationery,East,Wholesale,1,3.15,0.0,Paid,3.15
+ORD00740,2025-01-27,C0196,P001,Wireless Mouse,Electronics,West,Retail,3,16.65,0.1,Paid,44.96
+ORD00741,2025-08-30,C0247,P001,Wireless Mouse,Electronics,West,Online,1,16.65,0.1,Paid,14.98
+ORD00742,2025-07-05,C0087,P008,Pen Set,Stationery,Central,Wholesale,3,5.99,0.1,Paid,16.17
+ORD00743,2025-02-06,C0077,P005,Coffee Mug,Home & Kitchen,East,Retail,2,9.5,0.15,Paid,16.15
+ORD00744,2025-01-19,C0109,P004,Water Bottle,Home & Kitchen,West,Wholesale,2,14.0,0.0,Paid,28.0
+ORD00745,2025-11-21,C0055,P004,Water Bottle,Home & Kitchen,South,Retail,2,14.0,0.0,Paid,28.0
+ORD00746,2025-12-24,C0219,P005,Coffee Mug,Home & Kitchen,West,Wholesale,2,9.5,0.15,Paid,16.15
+ORD00747,2025-01-30,C0213,P001,Wireless Mouse,Electronics,North,Online,2,20.35,0.0,Paid,40.7
+ORD00748,2025-10-23,C0166,P009,Backpack,Accessories,East,Wholesale,1,39.0,0.05,Paid,37.05
+ORD00749,2025-08-09,C0043,P001,Wireless Mouse,Electronics,North,Retail,1,16.65,0.1,Paid,14.98
+ORD00750,2025-08-07,C0021,P006,Desk Lamp,Home & Kitchen,West,Wholesale,5,32.0,0.1,Paid,144.0
+ORD00751,2025-04-30,C0021,P006,Desk Lamp,Home & Kitchen,South,Wholesale,5,35.2,0.0,Paid,176.0
+ORD00752,2025-10-04,C0227,P001,Wireless Mouse,Electronics,North,Wholesale,6,18.5,0.0,Paid,111.0
+ORD00753,2025-06-21,C0109,P006,Desk Lamp,Home & Kitchen,South,Online,1,32.0,0.05,Paid,30.4
+ORD00754,2025-11-18,C0019,P001,Wireless Mouse,Electronics,East,Wholesale,5,16.65,0.0,Returned,83.25
+ORD00755,2025-09-15,C0063,P004,Water Bottle,Home & Kitchen,West,Wholesale,4,14.0,0.0,Paid,56.0
+ORD00756,2025-03-22,C0039,P002,Keyboard,Electronics,West,Online,2,29.99,0.1,Returned,53.98
+ORD00757,2025-08-04,C0029,P005,Coffee Mug,Home & Kitchen,North,Wholesale,1,9.5,0.15,Paid,8.07
+ORD00758,2025-01-17,C0030,P009,Backpack,Accessories,East,Wholesale,3,39.0,0.0,Pending,117.0
+ORD00759,2025-08-02,C0027,P009,Backpack,Accessories,East,Online,4,39.0,0.1,Paid,140.4
+ORD00760,2025-01-10,C0047,P005,Coffee Mug,Home & Kitchen,East,Wholesale,1,8.55,0.1,Paid,7.7
+ORD00761,2025-03-23,C0172,P002,Keyboard,Electronics,South,Wholesale,3,26.99,0.1,Paid,72.87
+ORD00762,2025-07-20,C0238,P006,Desk Lamp,Home & Kitchen,East,Wholesale,1,28.8,0.0,Paid,28.8
+ORD00763,2025-07-23,C0194,P004,Water Bottle,Home & Kitchen,East,Retail,4,12.6,0.1,Paid,45.36
+ORD00764,2025-01-01,C0135,P007,Notebook,Stationery,North,Wholesale,1,3.15,0.1,Pending,2.84
+ORD00765,2025-12-25,C0146,P002,Keyboard,Electronics,South,Retail,1,29.99,0.1,Returned,26.99
+ORD00766,2025-09-09,C0247,P004,Water Bottle,Home & Kitchen,South,Retail,2,12.6,0.0,Paid,25.2
+ORD00767,2025-02-13,C0015,P010,Phone Stand,Accessories,South,Online,1,12.0,0.0,Paid,12.0
+ORD00768,2025-02-20,C0067,P003,Usb-C Cable,Electronics,Central,Online,1,8.99,0.0,Paid,8.99
+ORD00769,2025-08-19,C0088,P008,Pen Set,Stationery,North,Retail,5,5.99,0.05,Paid,28.45
+ORD00770,2025-07-30,C0021,P010,Phone Stand,Accessories,West,Wholesale,1,13.2,0.05,Paid,12.54
+ORD00771,2025-02-25,C0108,P009,Backpack,Accessories,North,Online,2,39.0,0.1,Paid,70.2
+ORD00772,2025-12-21,C0081,P006,Desk Lamp,Home & Kitchen,North,Retail,3,28.8,0.0,Paid,86.4
+ORD00773,2025-01-22,C0111,P002,Keyboard,Electronics,East,Wholesale,2,29.99,0.05,Paid,56.98
+ORD00774,2025-03-25,C0103,P010,Phone Stand,Accessories,Central,Online,6,13.2,0.0,Paid,79.2
+ORD00775,2025-02-09,C0118,P008,Pen Set,Stationery,Central,Wholesale,2,5.39,0.05,Paid,10.24
+ORD00776,2025-07-03,C0138,P010,Phone Stand,Accessories,South,Retail,3,13.2,0.05,Paid,37.62
+ORD00777,2025-01-20,C0185,P007,Notebook,Stationery,South,Retail,2,3.15,0.0,Paid,6.3
+ORD00778,2025-11-22,C0125,P007,Notebook,Stationery,East,Retail,5,3.5,0.0,Pending,17.5
+ORD00779,2025-12-15,C0072,P004,Water Bottle,Home & Kitchen,Central,Online,1,14.0,0.1,Paid,12.6
+ORD00780,2025-06-15,C0118,P002,Keyboard,Electronics,Central,Online,2,29.99,0.05,Paid,56.98
+ORD00781,2025-06-25,C0044,P010,Phone Stand,Accessories,South,Wholesale,1,12.0,0.0,Paid,12.0
+ORD00782,2025-01-02,C0094,P006,Desk Lamp,Home & Kitchen,Central,Online,1,32.0,0.05,Pending,30.4
+ORD00783,2025-10-07,C0189,P005,Coffee Mug,Home & Kitchen,East,Retail,1,9.5,0.0,Paid,9.5
+ORD00784,2025-02-16,C0053,P010,Phone Stand,Accessories,East,Retail,1,12.0,0.15,Pending,10.2
+ORD00785,2025-02-17,C0095,P002,Keyboard,Electronics,East,Online,6,29.99,0.15,Paid,152.95
+ORD00786,2025-01-03,C0248,P010,Phone Stand,Accessories,Central,Wholesale,2,12.0,0.0,Returned,24.0
+ORD00787,2025-04-01,C0164,P001,Wireless Mouse,Electronics,East,Wholesale,4,18.5,0.0,Paid,74.0
+ORD00788,2025-04-13,C0129,P003,Usb-C Cable,Electronics,North,Wholesale,2,8.99,0.1,Paid,16.18
+ORD00789,2025-03-10,C0009,P003,Unknown,Electronics,South,Retail,1,8.99,0.1,Paid,8.09
+ORD00790,2025-03-26,C0049,P010,Phone Stand,Accessories,North,Wholesale,1,12.0,0.0,Paid,12.0
+ORD00791,2025-12-12,C0230,P010,Phone Stand,Accessories,West,Retail,3,13.2,0.15,Paid,33.66
+ORD00792,2025-02-16,C0095,P001,Wireless Mouse,Electronics,Central,Wholesale,1,18.5,0.05,Paid,17.58
+ORD00793,2025-07-05,C0062,P006,Desk Lamp,Home & Kitchen,East,Retail,3,32.0,0.0,Paid,96.0
+ORD00794,2025-07-19,C0115,P008,Pen Set,Stationery,Central,Retail,2,6.59,0.0,Paid,13.18
+ORD00795,2025-10-12,C0246,P009,Backpack,Accessories,West,Online,1,39.0,0.15,Paid,33.15
+ORD00796,2025-12-02,C0102,P007,Notebook,Stationery,West,Retail,2,3.85,0.15,Paid,6.54
+ORD00797,2025-08-04,C0205,P009,Backpack,Accessories,South,Online,2,39.0,0.05,Paid,74.1
+ORD00798,2025-02-11,Unknown,P008,Pen Set,Stationery,South,Online,4,6.59,0.05,Paid,25.04
+ORD00799,2025-05-09,C0087,P002,Keyboard,Electronics,South,Retail,3,32.99,0.1,Paid,89.07
+ORD00800,2025-11-22,C0053,P003,Usb-C Cable,Electronics,South,Retail,3,8.99,0.0,Paid,26.97
+ORD00801,2025-04-13,C0024,P002,Keyboard,Electronics,West,Online,1,32.99,0.0,Paid,32.99
+ORD00802,2025-04-15,C0239,P001,Wireless Mouse,Electronics,East,Retail,1,20.35,0.05,Paid,19.33
+ORD00803,2025-02-04,C0024,P010,Phone Stand,Accessories,West,Wholesale,2,12.0,0.0,Paid,24.0
+ORD00804,2025-12-01,C0218,P009,Backpack,Accessories,East,Wholesale,2,35.1,0.15,Paid,59.67
+ORD00805,2025-04-13,C0041,P010,Phone Stand,Accessories,South,Retail,1,12.0,0.05,Paid,11.4
+ORD00806,2025-12-23,C0176,P007,Notebook,Stationery,South,Online,5,3.15,0.1,Paid,14.18
+ORD00807,2025-11-29,C0001,P005,Coffee Mug,Home & Kitchen,West,Wholesale,5,9.5,0.1,Paid,42.75
+ORD00808,2025-03-06,C0069,P009,Backpack,Accessories,East,Retail,2,39.0,0.05,Paid,74.1
+ORD00809,2025-03-09,C0036,P005,Coffee Mug,Home & Kitchen,West,Online,1,9.5,0.0,Paid,9.5
+ORD00810,2025-01-21,C0100,P009,Backpack,Accessories,West,Wholesale,2,39.0,0.15,Paid,66.3
+ORD00811,2025-06-08,C0243,P005,Coffee Mug,Home & Kitchen,North,Wholesale,2,9.5,0.0,Paid,19.0
+ORD00812,2025-12-19,C0099,P004,Water Bottle,Home & Kitchen,South,Wholesale,1,14.0,0.0,Paid,14.0
+ORD00813,2025-07-30,C0123,P004,Water Bottle,Home & Kitchen,Central,Retail,1,12.6,0.1,Paid,11.34
+ORD00814,2025-12-21,C0133,P007,Notebook,Stationery,North,Retail,1,3.5,0.0,Paid,3.5
+ORD00815,2025-05-17,C0177,P001,Wireless Mouse,Electronics,North,Retail,6,18.5,0.0,Paid,111.0
+ORD00816,2025-06-06,C0079,P002,Keyboard,Electronics,Central,Retail,3,29.99,0.0,Paid,89.97
+ORD00817,2025-04-24,C0062,P007,Notebook,Stationery,South,Retail,1,3.5,0.15,Paid,2.98
+ORD00818,2025-04-22,C0217,P010,Phone Stand,Accessories,North,Retail,1,12.0,0.15,Paid,10.2
+ORD00819,2025-01-08,C0044,P001,Wireless Mouse,Electronics,South,Online,6,20.35,0.15,Returned,103.79
+ORD00820,2025-05-06,C0067,P009,Backpack,Accessories,South,Online,1,35.1,0.05,Paid,33.34
+ORD00821,2025-03-09,C0025,P009,Backpack,Accessories,East,Online,2,39.0,0.1,Paid,70.2
+ORD00822,2025-09-03,C0041,P007,Notebook,Stationery,West,Wholesale,2,3.85,0.1,Paid,6.93
+ORD00823,2025-02-27,C0106,P002,Keyboard,Electronics,Unknown,Retail,2,32.99,0.05,Paid,62.68
+ORD00824,2025-01-03,C0026,P002,Keyboard,Electronics,North,Retail,3,29.99,0.15,Paid,76.47
+ORD00825,2025-01-11,C0103,P010,Phone Stand,Accessories,South,Retail,5,12.0,0.0,Paid,60.0
+ORD00826,2025-10-05,C0181,P008,Pen Set,Stationery,East,Retail,1,5.99,0.0,Paid,5.99
+ORD00827,2025-04-25,C0020,P008,Pen Set,Stationery,North,Wholesale,5,5.39,0.15,Paid,22.91
+ORD00828,2025-02-09,C0224,P008,Pen Set,Stationery,South,Wholesale,3,5.99,0.05,Paid,17.07
+ORD00829,2025-06-18,C0033,P010,Phone Stand,Accessories,East,Online,4,12.0,0.05,Paid,45.6
+ORD00830,2025-03-13,C0133,P007,Notebook,Stationery,South,Online,2,3.5,0.15,Paid,5.95
+ORD00831,2025-06-10,C0107,P005,Coffee Mug,Home & Kitchen,North,Wholesale,1,10.45,0.0,Paid,10.45
+ORD00832,2025-06-03,C0176,P010,Phone Stand,Accessories,North,Online,2,10.8,0.0,Pending,21.6
+ORD00833,2025-03-13,C0220,P002,Keyboard,Electronics,South,Online,2,29.99,0.15,Paid,50.98
+ORD00834,2025-05-20,C0099,P006,Desk Lamp,Home & Kitchen,East,Wholesale,2,32.0,0.0,Pending,64.0
+ORD00835,2025-07-02,C0009,P005,Coffee Mug,Home & Kitchen,West,Retail,2,10.45,0.0,Pending,20.9
+ORD00836,2025-08-18,C0131,P003,Usb-C Cable,Electronics,South,Wholesale,5,8.99,0.0,Paid,44.95
+ORD00837,2025-05-13,C0067,P002,Keyboard,Electronics,East,Online,6,29.99,0.1,Paid,161.95
+ORD00838,2025-05-10,C0037,P002,Keyboard,Electronics,Central,Wholesale,1,26.99,0.1,Returned,24.29
+ORD00839,2025-05-23,C0060,P010,Phone Stand,Accessories,South,Online,1,12.0,0.05,Paid,11.4
+ORD00840,2025-09-15,C0152,P001,Wireless Mouse,Electronics,South,Retail,6,18.5,0.05,Paid,105.45
+ORD00841,2025-10-31,C0065,P003,Usb-C Cable,Electronics,Central,Wholesale,3,8.09,0.0,Pending,24.27
+ORD00842,2025-11-17,C0149,P006,Desk Lamp,Home & Kitchen,East,Retail,4,28.8,0.05,Paid,109.44
+ORD00843,2025-05-07,C0123,P004,Water Bottle,Home & Kitchen,South,Wholesale,1,12.6,0.1,Paid,11.34
+ORD00844,2025-03-26,C0011,P002,Keyboard,Electronics,Central,Wholesale,1,32.99,0.05,Paid,31.34
+ORD00845,2025-04-25,Unknown,P008,Pen Set,Stationery,West,Wholesale,6,6.59,0.05,Paid,37.56
+ORD00846,2025-08-15,C0002,P002,Keyboard,Electronics,Central,Online,3,29.99,0.0,Paid,89.97
+ORD00847,2025-02-07,C0148,P005,Coffee Mug,Home & Kitchen,South,Online,2,10.45,0.0,Paid,20.9
+ORD00848,2025-11-19,C0225,P010,Phone Stand,Accessories,North,Wholesale,2,10.8,0.15,Paid,18.36
+ORD00849,2025-11-28,C0094,P009,Backpack,Accessories,Central,Retail,1,39.0,0.15,Paid,33.15
+ORD00850,2025-03-10,C0216,P006,Desk Lamp,Home & Kitchen,North,Retail,4,35.2,0.1,Paid,126.72
+ORD00851,2025-12-31,C0234,P002,Keyboard,Electronics,North,Retail,1,32.99,0.1,Paid,29.69
+ORD00852,2025-03-18,C0188,P002,Keyboard,Electronics,East,Retail,1,29.99,0.1,Paid,26.99
+ORD00853,2025-11-26,C0024,P005,Coffee Mug,Home & Kitchen,South,Online,1,8.55,0.0,Paid,8.55
+ORD00854,2025-01-29,C0151,P010,Phone Stand,Accessories,Central,Retail,1,12.0,0.0,Paid,12.0
+ORD00855,2025-07-05,C0142,P005,Coffee Mug,Home & Kitchen,Central,Retail,5,8.55,0.05,Paid,40.61
+ORD00856,2025-08-19,C0232,P008,Pen Set,Stationery,South,Online,2,5.39,0.0,Pending,10.78
+ORD00857,2025-11-22,C0227,P006,Desk Lamp,Home & Kitchen,Central,Retail,3,32.0,0.1,Paid,86.4
+ORD00858,2025-01-11,C0091,P010,Phone Stand,Accessories,South,Online,1,13.2,0.15,Paid,11.22
+ORD00859,2025-01-16,C0168,P001,Wireless Mouse,Electronics,West,Wholesale,1,18.5,0.0,Paid,18.5
+ORD00860,2025-05-14,C0216,P004,Water Bottle,Home & Kitchen,East,Online,1,12.6,0.0,Paid,12.6
+ORD00861,2025-04-13,C0225,P005,Coffee Mug,Home & Kitchen,North,Online,1,9.5,0.15,Paid,8.07
+ORD00862,2025-07-01,C0199,P010,Phone Stand,Accessories,South,Wholesale,4,12.0,0.05,Pending,45.6
+ORD00863,2025-09-13,C0186,P010,Phone Stand,Accessories,Central,Wholesale,1,12.0,0.05,Paid,11.4
+ORD00864,2025-02-06,C0026,P004,Water Bottle,Home & Kitchen,North,Wholesale,2,14.0,0.1,Paid,25.2
+ORD00865,2025-12-14,C0099,P006,Desk Lamp,Home & Kitchen,East,Wholesale,1,35.2,0.05,Paid,33.44
+ORD00866,2025-01-15,C0159,P007,Notebook,Stationery,East,Online,2,3.5,0.15,Paid,5.95
+ORD00867,2025-05-10,C0084,P002,Keyboard,Electronics,West,Retail,1,29.99,0.0,Paid,29.99
+ORD00868,2025-07-13,C0123,P010,Phone Stand,Accessories,Central,Wholesale,2,12.0,0.15,Paid,20.4
+ORD00869,2025-07-10,C0108,P002,Keyboard,Electronics,West,Wholesale,1,29.99,0.15,Paid,25.49
+ORD00870,2025-01-21,C0138,P008,Pen Set,Stationery,East,Wholesale,1,5.39,0.05,Paid,5.12
+ORD00871,2025-11-02,C0151,P005,Coffee Mug,Home & Kitchen,Central,Online,1,9.5,0.1,Paid,8.55
+ORD00872,2025-04-11,C0149,P008,Pen Set,Stationery,South,Retail,2,5.99,0.0,Paid,11.98
+ORD00873,2025-04-05,C0226,P001,Wireless Mouse,Electronics,East,Online,1,18.5,0.0,Paid,18.5
+ORD00874,2025-05-22,C0172,P007,Notebook,Stationery,North,Retail,2,3.5,0.05,Paid,6.65
+ORD00875,2025-06-17,C0047,P002,Keyboard,Electronics,East,Retail,1,29.99,0.0,Pending,29.99
+ORD00876,2025-07-18,C0151,P009,Backpack,Accessories,Central,Retail,6,39.0,0.05,Paid,222.3
+ORD00877,2025-10-11,C0123,P003,Usb-C Cable,Electronics,South,Retail,4,8.99,0.0,Paid,35.96
+ORD00878,2025-11-05,C0200,P008,Pen Set,Stationery,West,Wholesale,2,6.59,0.1,Paid,11.86
+ORD00879,2025-10-20,C0226,P001,Wireless Mouse,Electronics,West,Wholesale,1,18.5,0.1,Paid,16.65
+ORD00880,2025-12-30,C0112,P005,Coffee Mug,Home & Kitchen,North,Wholesale,1,9.5,0.1,Paid,8.55
+ORD00881,2025-08-28,C0124,P010,Phone Stand,Accessories,East,Wholesale,6,12.0,0.15,Paid,61.2
+ORD00882,2025-01-09,C0048,P002,Keyboard,Electronics,East,Retail,2,29.99,0.0,Paid,59.98
+ORD00883,2025-10-08,C0147,P010,Phone Stand,Accessories,East,Retail,1,12.0,0.1,Paid,10.8
+ORD00884,2025-08-28,C0138,P005,Coffee Mug,Home & Kitchen,East,Retail,3,8.55,0.05,Paid,24.37
+ORD00885,2025-07-23,C0054,P002,Keyboard,Electronics,East,Wholesale,4,29.99,0.1,Paid,107.96
+ORD00886,2025-12-15,C0225,P002,Keyboard,Electronics,South,Retail,5,29.99,0.1,Paid,134.95
+ORD00887,2025-04-21,C0006,P005,Coffee Mug,Home & Kitchen,West,Wholesale,3,8.55,0.15,Paid,21.8
+ORD00888,2025-02-09,C0032,P001,Wireless Mouse,Electronics,Central,Online,3,16.65,0.0,Paid,49.95
+ORD00889,2025-08-30,C0199,P009,Backpack,Accessories,Central,Retail,1,39.0,0.1,Paid,35.1
+ORD00890,2025-10-29,C0022,P003,Usb-C Cable,Electronics,East,Wholesale,2,8.99,0.05,Paid,17.08
+ORD00891,2025-08-07,C0092,P006,Desk Lamp,Home & Kitchen,South,Wholesale,3,35.2,0.1,Paid,95.04
+ORD00892,2025-08-09,C0009,P001,Wireless Mouse,Electronics,North,Online,2,18.5,0.15,Paid,31.45
+ORD00893,2025-09-19,C0248,P010,Phone Stand,Accessories,East,Online,3,12.0,0.15,Paid,30.6
+ORD00894,2025-08-21,C0195,P009,Backpack,Accessories,East,Retail,2,39.0,0.0,Paid,78.0
+ORD00895,2025-02-08,C0053,P009,Backpack,Accessories,South,Retail,3,39.0,0.0,Paid,117.0
+ORD00896,2025-10-18,C0077,P004,Water Bottle,Home & Kitchen,West,Wholesale,5,14.0,0.05,Paid,66.5
+ORD00897,2025-11-27,C0184,P004,Water Bottle,Home & Kitchen,North,Retail,1,15.4,0.15,Returned,13.09
+ORD00898,2025-02-24,C0231,P007,Notebook,Stationery,South,Retail,2,3.5,0.0,Paid,7.0
+ORD00899,2025-10-19,C0089,P009,Backpack,Accessories,West,Online,5,42.9,0.0,Paid,214.5
+ORD00900,2025-05-23,C0223,P002,Keyboard,Electronics,North,Retail,3,29.99,0.1,Paid,80.97
+ORD00901,2025-06-02,C0077,P007,Notebook,Stationery,Central,Online,5,3.5,0.15,Returned,14.88
+ORD00902,2025-10-26,C0089,P006,Desk Lamp,Home & Kitchen,East,Wholesale,3,32.0,0.05,Returned,91.2
+ORD00903,2025-03-27,C0126,P007,Notebook,Stationery,North,Wholesale,1,3.5,0.0,Paid,3.5
+ORD00904,2025-08-28,C0136,P010,Phone Stand,Accessories,West,Retail,2,12.0,0.15,Paid,20.4
+ORD00905,2025-07-27,C0019,P002,Keyboard,Electronics,Central,Online,5,26.99,0.0,Paid,134.95
+ORD00906,2025-06-25,C0140,P007,Notebook,Stationery,North,Wholesale,2,3.15,0.0,Paid,6.3
+ORD00907,2025-04-26,C0163,P006,Desk Lamp,Home & Kitchen,South,Retail,6,32.0,0.0,Paid,192.0
+ORD00908,2025-04-06,C0126,P002,Keyboard,Electronics,South,Retail,2,26.99,0.05,Paid,51.28
+ORD00909,2025-03-11,C0148,P009,Backpack,Accessories,Central,Wholesale,2,39.0,0.0,Pending,78.0
+ORD00910,2025-10-03,C0179,P006,Desk Lamp,Home & Kitchen,Central,Retail,1,32.0,0.0,Returned,32.0
+ORD00911,2025-02-23,C0172,P008,Pen Set,Stationery,South,Retail,2,5.99,0.0,Paid,11.98
+ORD00912,2025-07-08,C0131,P007,Notebook,Stationery,East,Retail,5,3.15,0.1,Paid,14.18
+ORD00913,2025-12-06,C0146,P001,Wireless Mouse,Electronics,Central,Wholesale,5,18.5,0.05,Paid,87.88
+ORD00914,2025-09-24,C0102,P001,Wireless Mouse,Electronics,East,Online,4,18.5,0.0,Paid,74.0
+ORD00915,2025-08-01,C0040,P001,Wireless Mouse,Electronics,East,Wholesale,1,18.5,0.0,Paid,18.5
+ORD00916,2025-06-29,C0176,P003,Usb-C Cable,Electronics,East,Wholesale,6,8.99,0.0,Paid,53.94
+ORD00917,2025-02-18,C0164,P010,Phone Stand,Accessories,Central,Online,3,10.8,0.1,Paid,29.16
+ORD00918,2025-07-28,C0093,P009,Backpack,Accessories,North,Wholesale,1,39.0,0.0,Paid,39.0
+ORD00919,2025-08-16,C0220,P009,Backpack,Accessories,North,Online,1,39.0,0.05,Paid,37.05
+ORD00920,2025-10-17,C0199,P007,Notebook,Stationery,East,Wholesale,1,3.15,0.15,Paid,2.68
+ORD00921,2025-03-16,C0034,P002,Keyboard,Electronics,West,Wholesale,1,26.99,0.15,Paid,22.94
+ORD00922,2025-05-04,C0019,P007,Notebook,Stationery,Central,Online,1,3.15,0.0,Paid,3.15
+ORD00923,2025-03-12,C0249,P008,Pen Set,Stationery,East,Retail,2,5.99,0.05,Pending,11.38
+ORD00924,2025-07-05,C0070,P007,Notebook,Stationery,North,Online,3,3.5,0.15,Paid,8.92
+ORD00925,2025-05-07,C0193,P007,Notebook,Stationery,East,Retail,6,3.15,0.0,Paid,18.9
+ORD00926,2025-12-06,C0193,P001,Wireless Mouse,Electronics,West,Wholesale,2,20.35,0.0,Paid,40.7
+ORD00927,2025-11-05,C0145,P001,Wireless Mouse,Electronics,Central,Online,1,20.35,0.0,Paid,20.35
+ORD00928,2025-05-29,C0205,P005,Coffee Mug,Home & Kitchen,Central,Wholesale,1,9.5,0.0,Paid,9.5
+ORD00929,2025-12-03,C0149,P007,Notebook,Stationery,West,Online,1,3.5,0.1,Pending,3.15
+ORD00930,2025-03-07,C0079,P003,Usb-C Cable,Electronics,West,Retail,5,8.09,0.0,Paid,40.45
+ORD00931,2025-08-06,C0077,P001,Wireless Mouse,Electronics,East,Online,2,16.65,0.05,Paid,31.63
+ORD00932,2025-06-05,C0172,P001,Wireless Mouse,Electronics,Central,Wholesale,4,18.5,0.0,Paid,74.0
+ORD00933,2025-07-22,C0185,P005,Coffee Mug,Home & Kitchen,North,Retail,3,9.5,0.0,Paid,28.5
+ORD00934,2025-02-12,C0119,P006,Desk Lamp,Home & Kitchen,East,Retail,5,32.0,0.0,Paid,160.0
+ORD00935,2025-01-22,C0105,P006,Desk Lamp,Home & Kitchen,North,Online,3,32.0,0.0,Paid,96.0
+ORD00936,2025-09-03,C0227,P008,Pen Set,Stationery,South,Online,1,6.59,0.1,Returned,5.93
+ORD00937,2025-09-25,C0170,P010,Phone Stand,Accessories,South,Wholesale,4,12.0,0.05,Paid,45.6
+ORD00938,2025-11-10,C0184,P001,Wireless Mouse,Electronics,North,Wholesale,5,16.65,0.15,Paid,70.76
+ORD00939,2025-10-26,C0159,P002,Keyboard,Electronics,East,Wholesale,4,29.99,0.05,Paid,113.96
+ORD00940,2025-02-19,C0242,P004,Water Bottle,Home & Kitchen,South,Retail,3,12.6,0.1,Paid,34.02
+ORD00941,2025-02-12,C0154,P002,Keyboard,Electronics,South,Online,1,29.99,0.05,Paid,28.49
+ORD00942,2025-08-01,C0148,P008,Pen Set,Stationery,Central,Wholesale,2,5.99,0.15,Paid,10.18
+ORD00943,2025-10-13,C0126,P006,Desk Lamp,Home & Kitchen,North,Retail,2,28.8,0.1,Paid,51.84
+ORD00944,2025-07-27,C0024,P008,Pen Set,Stationery,Central,Retail,4,6.59,0.0,Paid,26.36
+ORD00945,2025-03-16,C0179,P006,Desk Lamp,Home & Kitchen,East,Wholesale,3,28.8,0.15,Paid,73.44
+ORD00946,2025-10-12,C0171,P010,Phone Stand,Accessories,East,Retail,2,12.0,0.05,Paid,22.8
+ORD00947,2025-01-26,C0115,P010,Phone Stand,Accessories,North,Online,4,12.0,0.0,Paid,48.0
+ORD00948,2025-04-01,C0137,P001,Wireless Mouse,Electronics,South,Retail,3,18.5,0.0,Paid,55.5
+ORD00949,2025-06-17,C0045,P004,Water Bottle,Home & Kitchen,West,Online,2,14.0,0.0,Paid,28.0
+ORD00950,2025-06-16,C0201,P002,Keyboard,Electronics,East,Retail,4,29.99,0.15,Paid,101.97
+ORD00951,2025-06-14,C0125,P003,Usb-C Cable,Electronics,North,Retail,1,8.99,0.15,Paid,7.64
+ORD00952,2025-07-07,C0082,P002,Keyboard,Electronics,East,Online,4,29.99,0.0,Paid,119.96
+ORD00953,2025-03-30,C0205,P004,Water Bottle,Home & Kitchen,South,Online,3,15.4,0.05,Paid,43.89
+ORD00954,2025-01-28,C0035,P001,Wireless Mouse,Electronics,North,Wholesale,4,16.65,0.15,Paid,56.61
+ORD00955,2025-04-21,C0015,P010,Phone Stand,Accessories,East,Online,3,12.0,0.15,Paid,30.6
+ORD00956,2025-10-08,C0219,P006,Desk Lamp,Home & Kitchen,North,Retail,2,32.0,0.0,Returned,64.0
+ORD00957,2025-03-11,C0037,P001,Wireless Mouse,Electronics,South,Online,3,18.5,0.15,Paid,47.18
+ORD00958,2025-02-05,C0048,P004,Water Bottle,Home & Kitchen,Central,Retail,1,14.0,0.1,Paid,12.6
+ORD00959,2025-01-29,C0127,P008,Pen Set,Stationery,South,Retail,1,6.59,0.0,Paid,6.59
+ORD00960,2025-09-28,C0132,P001,Wireless Mouse,Electronics,West,Online,2,16.65,0.1,Paid,29.97
+ORD00961,2025-12-20,C0231,P009,Backpack,Accessories,Central,Retail,5,35.1,0.1,Paid,157.95
+ORD00962,2025-01-28,C0223,P001,Wireless Mouse,Electronics,Central,Wholesale,3,16.65,0.0,Paid,49.95
+ORD00963,2025-05-03,C0064,P010,Phone Stand,Accessories,North,Wholesale,2,13.2,0.0,Paid,26.4
+ORD00964,2025-07-16,C0198,P005,Coffee Mug,Home & Kitchen,North,Wholesale,3,9.5,0.1,Paid,25.65
+ORD00965,2025-12-22,C0054,P002,Keyboard,Electronics,South,Online,1,29.99,0.05,Paid,28.49
+ORD00966,2025-02-12,C0074,P007,Notebook,Stationery,South,Retail,4,3.5,0.0,Paid,14.0
+ORD00967,2025-01-15,C0053,P001,Wireless Mouse,Electronics,West,Retail,2,18.5,0.15,Paid,31.45
+ORD00968,2025-10-26,C0020,P006,Desk Lamp,Home & Kitchen,West,Online,3,35.2,0.0,Paid,105.6
+ORD00969,2025-04-25,C0159,P010,Phone Stand,Accessories,South,Wholesale,4,10.8,0.1,Paid,38.88
+ORD00970,2025-04-21,C0112,P006,Desk Lamp,Home & Kitchen,North,Wholesale,1,32.0,0.15,Paid,27.2
+ORD00971,2025-06-02,C0104,P006,Desk Lamp,Home & Kitchen,East,Wholesale,2,32.0,0.0,Paid,64.0
+ORD00972,2025-06-18,C0228,P009,Backpack,Accessories,Central,Online,6,39.0,0.0,Paid,234.0
+ORD00973,2025-06-18,C0205,P009,Backpack,Accessories,Central,Retail,6,39.0,0.0,Paid,234.0
+ORD00974,2025-06-05,C0165,P009,Backpack,Accessories,North,Online,2,39.0,0.0,Paid,78.0
+ORD00975,2025-11-27,C0014,P004,Water Bottle,Home & Kitchen,West,Online,2,14.0,0.0,Paid,28.0
+ORD00976,2025-10-12,C0018,P002,Keyboard,Electronics,West,Wholesale,3,26.99,0.0,Paid,80.97
+ORD00977,2025-05-08,C0210,P010,Phone Stand,Accessories,North,Wholesale,1,12.0,0.15,Paid,10.2
+ORD00978,2025-08-24,C0086,P008,Pen Set,Stationery,North,Online,3,5.99,0.05,Paid,17.07
+ORD00979,2025-10-03,C0035,P005,Coffee Mug,Home & Kitchen,Central,Wholesale,1,9.5,0.05,Paid,9.02
+ORD00980,2025-02-17,C0240,P004,Water Bottle,Home & Kitchen,East,Online,5,14.0,0.1,Paid,63.0
+ORD00981,2025-03-14,C0004,P004,Water Bottle,Home & Kitchen,West,Online,2,15.4,0.15,Paid,26.18
+ORD00982,2025-02-08,C0220,P010,Phone Stand,Accessories,South,Wholesale,2,13.2,0.05,Paid,25.08
+ORD00983,2025-09-23,C0126,P010,Phone Stand,Accessories,Central,Retail,3,12.0,0.0,Paid,36.0
+ORD00984,2025-06-01,C0158,P004,Water Bottle,Home & Kitchen,Central,Retail,1,12.6,0.05,Returned,11.97
+ORD00985,2025-09-21,C0244,P002,Keyboard,Electronics,East,Online,1,29.99,0.1,Pending,26.99
+ORD00986,2025-02-18,C0051,P005,Coffee Mug,Home & Kitchen,North,Retail,2,9.5,0.05,Pending,18.05
+ORD00987,2025-10-28,C0062,P002,Keyboard,Electronics,West,Retail,2,26.99,0.0,Paid,53.98
+ORD00988,2025-12-05,C0066,P009,Backpack,Accessories,West,Online,2,35.1,0.0,Paid,70.2
+ORD00989,2025-02-24,C0061,P002,Keyboard,Electronics,North,Retail,2,32.99,0.15,Pending,56.08
+ORD00990,2025-07-29,C0239,P001,Wireless Mouse,Electronics,North,Retail,1,18.5,0.05,Paid,17.58
+ORD00991,2025-02-26,C0027,P007,Notebook,Stationery,East,Online,3,3.5,0.15,Paid,8.92
+ORD00992,2025-04-21,C0101,P009,Backpack,Accessories,West,Retail,2,39.0,0.1,Paid,70.2
+ORD00993,2025-05-10,C0023,P009,Backpack,Accessories,East,Online,4,39.0,0.0,Pending,156.0
+ORD00994,2025-02-07,C0100,P003,Usb-C Cable,Electronics,North,Retail,5,8.09,0.05,Paid,38.43
+ORD00995,2025-10-27,C0110,P008,Pen Set,Stationery,West,Online,2,5.99,0.1,Paid,10.78
+ORD00996,2025-12-31,C0108,P009,Backpack,Accessories,East,Retail,2,39.0,0.0,Returned,78.0
+ORD00997,2025-09-25,C0149,P005,Coffee Mug,Home & Kitchen,North,Wholesale,4,8.55,0.0,Paid,34.2
+ORD00998,2025-01-14,C0001,P009,Backpack,Accessories,North,Online,3,35.1,0.05,Paid,100.04
+ORD00999,2025-10-06,C0009,P005,Coffee Mug,Home & Kitchen,South,Online,2,9.5,0.0,Paid,19.0
+ORD01000,2025-07-26,C0090,P001,Wireless Mouse,Electronics,West,Retail,2,16.65,0.15,Paid,28.3
+ORD01001,2025-10-10,C0074,P007,Notebook,Stationery,East,Wholesale,2,3.5,0.0,Paid,7.0
+ORD01002,2025-12-28,C0093,P007,Notebook,Stationery,North,Wholesale,3,3.85,0.0,Paid,11.55
+ORD01003,2025-07-26,C0013,P001,Wireless Mouse,Electronics,West,Retail,1,18.5,0.1,Paid,16.65
+ORD01004,2025-10-24,C0155,P008,Pen Set,Stationery,West,Online,2,5.99,0.1,Paid,10.78
+ORD01005,2025-05-18,C0063,P001,Wireless Mouse,Electronics,Central,Retail,1,18.5,0.15,Paid,15.72
+ORD01006,2025-02-22,C0206,P006,Desk Lamp,Home & Kitchen,West,Wholesale,1,32.0,0.0,Paid,32.0
+ORD01007,2025-01-10,C0240,P007,Notebook,Stationery,Central,Wholesale,1,3.5,0.1,Paid,3.15
+ORD01008,2025-08-01,C0052,P007,Notebook,Stationery,Central,Wholesale,1,3.5,0.0,Paid,3.5
+ORD01009,2025-06-17,Unknown,P007,Notebook,Stationery,East,Retail,5,3.85,0.0,Paid,19.25
+ORD01010,2025-12-29,C0210,P006,Desk Lamp,Home & Kitchen,South,Retail,1,32.0,0.0,Pending,32.0
+ORD01011,2025-09-26,C0186,P009,Backpack,Accessories,East,Wholesale,6,35.1,0.0,Paid,210.6
+ORD01012,2025-06-12,C0015,P004,Water Bottle,Home & Kitchen,Central,Online,1,12.6,0.0,Paid,12.6
+ORD01013,2025-04-28,C0226,P003,Usb-C Cable,Electronics,East,Wholesale,1,9.89,0.1,Paid,8.9
+ORD01014,2025-07-29,C0092,P004,Water Bottle,Home & Kitchen,Central,Wholesale,3,14.0,0.05,Paid,39.9
+ORD01015,2025-07-05,C0088,P005,Coffee Mug,Home & Kitchen,Central,Online,4,9.5,0.05,Pending,36.1
+ORD01016,2025-07-30,C0024,P003,Usb-C Cable,Electronics,South,Online,4,8.99,0.1,Paid,32.36
+ORD01017,2025-09-30,C0068,P002,Keyboard,Electronics,West,Online,1,29.99,0.15,Paid,25.49
+ORD01018,2025-04-21,C0002,P004,Water Bottle,Home & Kitchen,North,Online,1,14.0,0.0,Paid,14.0
+ORD01019,2025-05-26,C0182,P008,Pen Set,Stationery,North,Online,3,5.39,0.05,Paid,15.36
+ORD01020,2025-12-05,C0056,P009,Backpack,Accessories,South,Wholesale,1,39.0,0.0,Paid,39.0
+ORD01021,2025-08-11,C0199,P001,Wireless Mouse,Electronics,East,Wholesale,5,20.35,0.1,Paid,91.58
+ORD01022,2025-10-23,C0006,P008,Pen Set,Stationery,North,Wholesale,5,6.59,0.05,Paid,31.3
+ORD01023,2025-02-16,C0249,P001,Wireless Mouse,Electronics,Central,Wholesale,5,18.5,0.1,Paid,83.25
+ORD01024,2025-03-14,C0234,P006,Desk Lamp,Home & Kitchen,West,Online,1,35.2,0.0,Paid,35.2
+ORD01025,2025-01-10,C0073,P001,Wireless Mouse,Electronics,East,Wholesale,2,18.5,0.1,Paid,33.3
+ORD01026,2025-08-05,C0143,P003,Usb-C Cable,Electronics,South,Retail,3,8.99,0.1,Paid,24.27
+ORD01027,2025-06-16,C0191,P005,Coffee Mug,Home & Kitchen,South,Online,1,9.5,0.1,Paid,8.55
+ORD01028,2025-03-15,C0187,P001,Wireless Mouse,Electronics,North,Wholesale,4,18.5,0.0,Paid,74.0
+ORD01029,2025-04-28,C0198,P009,Backpack,Accessories,Central,Retail,1,35.1,0.15,Paid,29.84
+ORD01030,2025-11-21,C0186,P002,Keyboard,Electronics,West,Retail,2,29.99,0.0,Paid,59.98
+ORD01031,2025-03-01,C0141,P002,Keyboard,Electronics,North,Online,3,32.99,0.0,Paid,98.97
+ORD01032,2025-12-23,C0127,P010,Phone Stand,Accessories,North,Retail,1,12.0,0.0,Paid,12.0
+ORD01033,2025-09-25,C0069,P008,Pen Set,Stationery,North,Online,5,5.39,0.0,Paid,26.95
+ORD01034,2025-05-27,C0060,P010,Phone Stand,Accessories,East,Online,6,10.8,0.0,Paid,64.8
+ORD01035,2025-03-02,C0017,P008,Pen Set,Stationery,North,Retail,3,5.99,0.05,Paid,17.07
+ORD01036,2025-10-20,C0046,P002,Keyboard,Electronics,South,Wholesale,4,29.99,0.0,Paid,119.96
+ORD01037,2025-07-11,C0118,P007,Notebook,Stationery,South,Online,1,3.85,0.0,Paid,3.85
+ORD01038,2025-03-02,C0015,P001,Wireless Mouse,Electronics,East,Wholesale,3,18.5,0.0,Paid,55.5
+ORD01039,2025-06-30,C0061,P009,Backpack,Accessories,Central,Retail,1,39.0,0.1,Paid,35.1
+ORD01040,2025-04-22,C0212,P007,Notebook,Stationery,West,Retail,6,3.5,0.0,Paid,21.0
+ORD01041,2025-02-12,C0112,P003,Usb-C Cable,Electronics,East,Wholesale,2,9.89,0.15,Paid,16.81
+ORD01042,2025-08-16,C0147,P003,Usb-C Cable,Electronics,South,Online,2,9.89,0.15,Paid,16.81
+ORD01043,2025-12-22,C0171,P007,Notebook,Stationery,Central,Retail,5,3.5,0.0,Paid,17.5
+ORD01044,2025-07-08,C0208,P005,Coffee Mug,Home & Kitchen,East,Retail,2,10.45,0.0,Paid,20.9
+ORD01045,2025-07-14,C0158,P010,Phone Stand,Accessories,West,Online,2,10.8,0.05,Paid,20.52
+ORD01046,2025-03-02,C0087,P003,Usb-C Cable,Electronics,South,Retail,2,8.99,0.0,Paid,17.98
+ORD01047,2025-09-11,C0128,P001,Wireless Mouse,Electronics,Central,Retail,5,18.5,0.1,Paid,83.25
+ORD01048,2025-05-14,C0107,P003,Usb-C Cable,Electronics,North,Online,1,8.99,0.0,Paid,8.99
+ORD01049,2025-08-23,C0228,P007,Notebook,Stationery,East,Wholesale,2,3.85,0.0,Paid,7.7
+ORD01050,2025-11-07,C0045,P009,Backpack,Accessories,West,Online,3,39.0,0.15,Paid,99.45
+ORD01051,2025-03-08,C0113,P004,Water Bottle,Home & Kitchen,West,Retail,2,14.0,0.15,Paid,23.8
+ORD01052,2025-09-17,C0079,P005,Coffee Mug,Home & Kitchen,North,Wholesale,1,10.45,0.0,Paid,10.45
+ORD01053,2025-10-18,C0064,P008,Pen Set,Stationery,Central,Retail,3,5.39,0.05,Paid,15.36
+ORD01054,2025-10-12,C0089,P003,Usb-C Cable,Electronics,Unknown,Online,2,8.99,0.15,Paid,15.28
+ORD01055,2025-08-07,C0161,P004,Water Bottle,Home & Kitchen,East,Wholesale,2,14.0,0.15,Paid,23.8
+ORD01056,2025-08-11,C0213,P004,Water Bottle,Home & Kitchen,South,Online,3,14.0,0.0,Paid,42.0
+ORD01057,2025-09-04,C0060,P008,Unknown,Stationery,East,Online,2,6.59,0.1,Paid,11.86
+ORD01058,2025-05-22,C0044,P003,Usb-C Cable,Electronics,North,Online,6,8.09,0.0,Paid,48.54
+ORD01059,2025-06-10,C0029,P003,Usb-C Cable,Electronics,Central,Retail,3,8.09,0.0,Paid,24.27
+ORD01060,2025-03-15,C0041,P001,Wireless Mouse,Electronics,Central,Wholesale,2,18.5,0.05,Paid,35.15
+ORD01061,2025-03-28,C0109,P002,Keyboard,Electronics,Central,Online,3,29.99,0.0,Paid,89.97
+ORD01062,2025-11-23,C0152,P005,Coffee Mug,Home & Kitchen,Central,Online,6,10.45,0.1,Paid,56.43
+ORD01063,2025-04-23,C0220,P008,Pen Set,Stationery,Central,Wholesale,3,5.39,0.1,Paid,14.55
+ORD01064,2025-10-21,C0226,P005,Coffee Mug,Home & Kitchen,South,Retail,1,10.45,0.0,Paid,10.45
+ORD01065,2025-10-16,C0200,P006,Desk Lamp,Home & Kitchen,West,Online,5,28.8,0.15,Paid,122.4
+ORD01066,2025-02-11,C0012,P010,Phone Stand,Accessories,North,Retail,3,12.0,0.0,Paid,36.0
+ORD01067,2025-06-28,C0016,P003,Usb-C Cable,Electronics,South,Retail,3,8.99,0.15,Paid,22.92
+ORD01068,2025-05-21,C0130,P001,Wireless Mouse,Electronics,Central,Wholesale,1,16.65,0.0,Paid,16.65
+ORD01069,2025-06-16,C0128,P001,Wireless Mouse,Electronics,West,Retail,4,20.35,0.15,Paid,69.19
+ORD01070,2025-08-26,C0020,P009,Backpack,Accessories,South,Online,5,39.0,0.0,Returned,195.0
+ORD01071,2025-12-16,C0084,P001,Wireless Mouse,Electronics,East,Wholesale,4,18.5,0.05,Paid,70.3
+ORD01072,2025-08-11,C0165,P008,Pen Set,Stationery,Central,Online,3,5.39,0.0,Paid,16.17
+ORD01073,2025-04-20,C0099,P004,Water Bottle,Home & Kitchen,Central,Wholesale,2,14.0,0.0,Paid,28.0
+ORD01074,2025-06-15,C0188,P008,Pen Set,Stationery,South,Wholesale,4,5.39,0.1,Paid,19.4
+ORD01075,2025-12-14,C0125,P001,Wireless Mouse,Electronics,East,Wholesale,4,18.5,0.1,Paid,66.6
+ORD01076,2025-01-09,C0201,P003,Usb-C Cable,Electronics,East,Online,2,8.09,0.1,Paid,14.56
+ORD01077,2025-05-03,C0033,P008,Pen Set,Stationery,North,Retail,1,6.59,0.0,Paid,6.59
+ORD01078,2025-12-05,C0182,P002,Keyboard,Electronics,Central,Wholesale,6,26.99,0.0,Returned,161.94
+ORD01079,2025-12-04,C0178,P005,Coffee Mug,Home & Kitchen,Central,Wholesale,2,9.5,0.0,Pending,19.0
+ORD01080,2025-05-15,C0078,P009,Backpack,Accessories,East,Online,4,35.1,0.0,Paid,140.4
+ORD01081,2025-01-29,C0144,P006,Desk Lamp,Home & Kitchen,West,Online,1,32.0,0.15,Returned,27.2
+ORD01082,2025-09-25,Unknown,P009,Backpack,Accessories,East,Wholesale,1,42.9,0.0,Paid,42.9
+ORD01083,2025-07-29,C0178,P002,Keyboard,Electronics,Central,Wholesale,2,26.99,0.05,Paid,51.28
+ORD01084,2025-07-16,C0142,P001,Wireless Mouse,Electronics,East,Wholesale,2,18.5,0.0,Paid,37.0
+ORD01085,2025-11-29,C0016,P007,Notebook,Stationery,North,Retail,3,3.5,0.15,Paid,8.92
+ORD01086,2025-02-18,C0201,P001,Wireless Mouse,Electronics,West,Retail,2,18.5,0.0,Paid,37.0
+ORD01087,2025-07-12,C0209,P006,Desk Lamp,Home & Kitchen,West,Online,3,32.0,0.15,Paid,81.6
+ORD01088,2025-03-10,Unknown,P009,Backpack,Accessories,North,Retail,3,42.9,0.0,Paid,128.7
+ORD01089,2025-07-26,C0077,P005,Coffee Mug,Home & Kitchen,Central,Online,3,10.45,0.05,Returned,29.78
+ORD01090,2025-06-06,C0005,P004,Water Bottle,Home & Kitchen,Central,Online,3,12.6,0.05,Paid,35.91
+ORD01091,2025-12-15,C0030,P004,Water Bottle,Home & Kitchen,South,Wholesale,3,14.0,0.05,Paid,39.9
+ORD01092,2025-11-26,C0220,P006,Desk Lamp,Home & Kitchen,North,Wholesale,3,35.2,0.05,Pending,100.32
+ORD01093,2025-12-31,C0090,P001,Wireless Mouse,Electronics,West,Online,3,18.5,0.1,Paid,49.95
+ORD01094,2025-03-28,C0014,P005,Coffee Mug,Home & Kitchen,West,Wholesale,4,9.5,0.1,Paid,34.2
+ORD01095,2025-04-05,C0223,P006,Desk Lamp,Home & Kitchen,North,Online,4,32.0,0.15,Paid,108.8
+ORD01096,2025-10-06,C0027,P006,Desk Lamp,Home & Kitchen,South,Retail,3,35.2,0.15,Paid,89.76
+ORD01097,2025-09-14,C0040,P003,Usb-C Cable,Electronics,Central,Retail,3,8.99,0.05,Paid,25.62
+ORD01098,2025-11-27,C0200,P003,Usb-C Cable,Electronics,North,Retail,2,8.99,0.0,Paid,17.98
+ORD01099,2025-02-28,C0147,P006,Desk Lamp,Home & Kitchen,West,Retail,3,32.0,0.1,Paid,86.4
+ORD01100,2025-10-15,C0178,P010,Phone Stand,Accessories,North,Retail,4,12.0,0.0,Paid,48.0
+ORD01101,2025-09-06,C0076,P002,Keyboard,Electronics,North,Online,5,29.99,0.1,Paid,134.95
+ORD01102,2025-01-18,C0070,P010,Phone Stand,Accessories,South,Wholesale,4,10.8,0.15,Paid,36.72
+ORD01103,2025-10-15,C0150,P009,Backpack,Accessories,East,Online,6,39.0,0.15,Paid,198.9
+ORD01104,2025-10-12,C0048,P006,Desk Lamp,Home & Kitchen,Central,Retail,3,28.8,0.05,Paid,82.08
+ORD01105,2025-06-22,C0141,P003,Usb-C Cable,Electronics,South,Retail,3,8.99,0.1,Paid,24.27
+ORD01106,2025-10-29,C0086,P008,Pen Set,Stationery,Central,Online,2,5.99,0.15,Paid,10.18
+ORD01107,2025-09-17,C0234,P003,Usb-C Cable,Electronics,East,Wholesale,1,8.09,0.1,Paid,7.28
+ORD01108,2025-12-30,C0215,P006,Desk Lamp,Home & Kitchen,North,Wholesale,4,28.8,0.15,Returned,97.92
+ORD01109,2025-12-14,C0030,P005,Coffee Mug,Home & Kitchen,South,Wholesale,1,9.5,0.05,Paid,9.02
+ORD01110,2025-08-13,C0217,P007,Notebook,Stationery,Central,Wholesale,1,3.5,0.1,Paid,3.15
+ORD01111,2025-07-10,C0224,P007,Notebook,Stationery,South,Online,5,3.5,0.0,Paid,17.5
+ORD01112,2025-12-16,C0076,P010,Phone Stand,Accessories,East,Wholesale,3,12.0,0.15,Paid,30.6
+ORD01113,2025-04-24,C0223,P004,Water Bottle,Home & Kitchen,West,Retail,1,14.0,0.15,Paid,11.9
+ORD01114,2025-07-25,C0105,P001,Wireless Mouse,Electronics,East,Retail,1,16.65,0.15,Paid,14.15
+ORD01115,2025-09-13,C0051,P002,Keyboard,Electronics,South,Wholesale,3,32.99,0.15,Paid,84.12
+ORD01116,2025-10-23,C0211,P010,Phone Stand,Accessories,East,Online,3,12.0,0.0,Paid,36.0
+ORD01117,2025-04-17,C0247,P007,Notebook,Stationery,South,Wholesale,1,3.15,0.0,Paid,3.15
+ORD01118,2025-07-21,C0114,P009,Backpack,Accessories,South,Wholesale,2,39.0,0.0,Paid,78.0
+ORD01119,2025-10-23,C0003,P008,Pen Set,Stationery,North,Retail,4,5.39,0.15,Paid,18.33
+ORD01120,2025-09-01,C0134,P004,Water Bottle,Home & Kitchen,South,Wholesale,1,12.6,0.0,Paid,12.6
+ORD01121,2025-07-26,C0107,P003,Usb-C Cable,Electronics,South,Wholesale,1,8.99,0.15,Paid,7.64
+ORD01122,2025-06-22,C0246,P001,Wireless Mouse,Electronics,East,Wholesale,2,18.5,0.15,Returned,31.45
+ORD01123,2025-04-07,C0051,P005,Coffee Mug,Home & Kitchen,East,Wholesale,5,9.5,0.15,Paid,40.38
+ORD01124,2025-08-03,C0092,P001,Wireless Mouse,Electronics,East,Retail,6,16.65,0.05,Paid,94.9
+ORD01125,2025-04-06,C0201,P001,Wireless Mouse,Electronics,Central,Retail,3,16.65,0.15,Paid,42.46
+ORD01126,2025-12-17,C0160,P004,Water Bottle,Home & Kitchen,West,Wholesale,1,14.0,0.05,Paid,13.3
+ORD01127,2025-09-02,C0111,P003,Usb-C Cable,Electronics,North,Retail,4,8.99,0.1,Paid,32.36
+ORD01128,2025-01-19,C0127,P008,Pen Set,Stationery,Central,Online,1,5.39,0.15,Paid,4.58
+ORD01129,2025-07-01,C0105,P008,Pen Set,Stationery,North,Online,2,5.99,0.0,Paid,11.98
+ORD01130,2025-09-15,C0164,P010,Phone Stand,Accessories,East,Wholesale,5,13.2,0.0,Paid,66.0
+ORD01131,2025-04-05,C0092,P008,Pen Set,Stationery,East,Retail,4,5.99,0.1,Paid,21.56
+ORD01132,2025-10-27,C0133,P004,Water Bottle,Home & Kitchen,Central,Retail,6,15.4,0.15,Paid,78.54
+ORD01133,2025-06-07,C0003,P010,Phone Stand,Accessories,East,Retail,1,12.0,0.05,Pending,11.4
+ORD01134,2025-10-24,C0106,P001,Wireless Mouse,Electronics,Central,Wholesale,5,20.35,0.15,Paid,86.49
+ORD01135,2025-09-26,C0191,P008,Pen Set,Stationery,Central,Wholesale,2,5.99,0.15,Paid,10.18
+ORD01136,2025-07-23,C0011,P009,Backpack,Accessories,South,Retail,3,42.9,0.0,Returned,128.7
+ORD01137,2025-12-09,C0249,P003,Usb-C Cable,Electronics,South,Online,1,8.99,0.0,Paid,8.99
+ORD01138,2025-10-06,C0184,P001,Wireless Mouse,Electronics,West,Online,5,16.65,0.0,Paid,83.25
+ORD01139,2025-08-29,C0141,P002,Keyboard,Electronics,West,Wholesale,4,29.99,0.1,Paid,107.96
+ORD01140,2025-01-21,C0234,P007,Notebook,Stationery,South,Wholesale,2,3.5,0.05,Paid,6.65
+ORD01141,2025-06-11,C0101,P010,Phone Stand,Accessories,West,Online,2,12.0,0.15,Paid,20.4
+ORD01142,2025-08-31,C0234,P006,Desk Lamp,Home & Kitchen,North,Online,1,32.0,0.0,Paid,32.0
+ORD01143,2025-01-12,C0007,P003,Usb-C Cable,Electronics,North,Online,1,8.99,0.0,Paid,8.99
+ORD01144,2025-10-30,C0095,P003,Usb-C Cable,Electronics,East,Online,2,9.89,0.1,Paid,17.8
+ORD01145,2025-02-01,C0063,P009,Backpack,Accessories,West,Wholesale,1,35.1,0.15,Paid,29.84
+ORD01146,2025-05-13,C0217,P003,Usb-C Cable,Electronics,West,Wholesale,2,8.99,0.1,Paid,16.18
+ORD01147,2025-03-07,C0187,P005,Coffee Mug,Home & Kitchen,North,Online,6,8.55,0.1,Paid,46.17
+ORD01148,2025-10-09,C0066,P002,Keyboard,Electronics,Central,Wholesale,1,26.99,0.0,Paid,26.99
+ORD01149,2025-09-28,C0042,P002,Keyboard,Electronics,Central,Online,3,29.99,0.05,Paid,85.47
+ORD01150,2025-10-19,C0048,P009,Backpack,Accessories,East,Online,3,35.1,0.0,Paid,105.3
+ORD01151,2025-09-11,C0221,P006,Desk Lamp,Home & Kitchen,South,Wholesale,4,32.0,0.15,Pending,108.8
+ORD01152,2025-11-04,C0235,P010,Phone Stand,Accessories,South,Retail,1,10.8,0.1,Paid,9.72
+ORD01153,2025-04-25,C0057,P008,Pen Set,Stationery,South,Retail,6,5.99,0.0,Paid,35.94
+ORD01154,2025-02-11,C0209,P010,Phone Stand,Accessories,West,Wholesale,2,12.0,0.0,Paid,24.0
+ORD01155,2025-04-22,C0018,P003,Usb-C Cable,Electronics,Central,Online,1,8.09,0.05,Returned,7.69
+ORD01156,2025-05-03,C0218,P004,Water Bottle,Home & Kitchen,North,Online,2,15.4,0.1,Paid,27.72
+ORD01157,2025-07-16,C0180,P009,Backpack,Accessories,Central,Wholesale,3,42.9,0.1,Paid,115.83
+ORD01158,2025-05-05,C0234,P006,Desk Lamp,Home & Kitchen,Central,Wholesale,2,32.0,0.0,Paid,64.0
+ORD01159,2025-07-06,C0063,P001,Wireless Mouse,Electronics,North,Wholesale,3,18.5,0.05,Paid,52.72
+ORD01160,2025-06-29,C0099,P004,Water Bottle,Home & Kitchen,South,Retail,1,14.0,0.1,Paid,12.6
+ORD01161,2025-04-05,C0113,P005,Coffee Mug,Home & Kitchen,North,Online,2,8.55,0.05,Paid,16.24
+ORD01162,2025-10-09,C0104,P001,Wireless Mouse,Electronics,East,Wholesale,4,18.5,0.1,Pending,66.6
+ORD01163,2025-12-07,C0216,P001,Wireless Mouse,Electronics,North,Wholesale,1,18.5,0.0,Paid,18.5
+ORD01164,2025-04-30,C0071,P005,Coffee Mug,Home & Kitchen,North,Online,2,9.5,0.15,Paid,16.15
+ORD01165,2025-11-02,C0037,P010,Phone Stand,Accessories,South,Retail,1,10.8,0.0,Paid,10.8
+ORD01166,2025-08-04,C0080,P008,Pen Set,Stationery,East,Retail,3,6.59,0.05,Paid,18.78
+ORD01167,2025-08-17,C0090,P002,Keyboard,Electronics,North,Online,1,29.99,0.0,Paid,29.99
+ORD01168,2025-09-09,C0012,P010,Phone Stand,Accessories,North,Retail,4,13.2,0.05,Paid,50.16
+ORD01169,2025-02-03,C0007,P005,Coffee Mug,Home & Kitchen,Central,Wholesale,3,9.5,0.0,Paid,28.5
+ORD01170,2025-12-01,C0086,P009,Backpack,Accessories,East,Retail,2,39.0,0.1,Paid,70.2
+ORD01171,2025-04-03,C0096,P005,Coffee Mug,Home & Kitchen,Central,Wholesale,2,10.45,0.15,Paid,17.76
+ORD01172,2025-04-24,C0184,P006,Desk Lamp,Home & Kitchen,South,Online,1,28.8,0.15,Paid,24.48
+ORD01173,2025-06-29,C0215,P005,Coffee Mug,Home & Kitchen,West,Retail,3,9.5,0.0,Paid,28.5
+ORD01174,2025-10-31,C0168,P004,Water Bottle,Home & Kitchen,North,Wholesale,2,14.0,0.0,Paid,28.0
+ORD01175,2025-02-27,C0140,P005,Coffee Mug,Home & Kitchen,West,Wholesale,1,9.5,0.0,Paid,9.5
+ORD01176,2025-11-23,C0116,P004,Water Bottle,Home & Kitchen,South,Retail,2,12.6,0.05,Paid,23.94
+ORD01177,2025-06-25,C0074,P010,Phone Stand,Accessories,East,Wholesale,5,12.0,0.0,Paid,60.0
+ORD01178,2025-05-15,C0144,P001,Wireless Mouse,Electronics,East,Wholesale,1,16.65,0.0,Paid,16.65
+ORD01179,2025-09-12,C0085,P010,Phone Stand,Accessories,South,Retail,3,12.0,0.1,Paid,32.4
+ORD01180,2025-05-20,C0250,P005,Coffee Mug,Home & Kitchen,East,Online,2,9.5,0.0,Paid,19.0
+ORD01181,2025-09-14,C0044,P007,Notebook,Stationery,East,Wholesale,2,3.85,0.05,Paid,7.32
+ORD01182,2025-05-21,C0058,P010,Phone Stand,Accessories,South,Wholesale,6,12.0,0.0,Pending,72.0
+ORD01183,2025-02-27,C0236,P003,Usb-C Cable,Electronics,East,Wholesale,4,8.99,0.0,Paid,35.96
+ORD01184,2025-04-04,C0117,P008,Pen Set,Stationery,East,Online,2,6.59,0.1,Paid,11.86
+ORD01185,2025-09-02,C0109,P008,Pen Set,Stationery,South,Retail,2,6.59,0.15,Paid,11.2
+ORD01186,2025-12-07,C0057,P008,Pen Set,Stationery,South,Wholesale,1,5.39,0.1,Paid,4.85
+ORD01187,2025-01-31,C0112,P007,Notebook,Stationery,West,Wholesale,1,3.15,0.0,Paid,3.15
+ORD01188,2025-09-25,C0128,P004,Water Bottle,Home & Kitchen,East,Wholesale,4,12.6,0.0,Paid,50.4
+ORD01189,2025-07-11,C0024,P006,Desk Lamp,Home & Kitchen,Unknown,Retail,2,28.8,0.15,Paid,48.96
+ORD01190,2025-12-14,C0081,P002,Keyboard,Electronics,East,Online,3,26.99,0.15,Paid,68.82
+ORD01191,2025-08-30,C0158,P009,Backpack,Accessories,South,Retail,4,39.0,0.05,Paid,148.2
+ORD01192,2025-01-18,C0077,P003,Usb-C Cable,Electronics,Central,Wholesale,1,8.99,0.1,Paid,8.09
+ORD01193,2025-10-08,C0108,P006,Desk Lamp,Home & Kitchen,East,Retail,6,35.2,0.15,Paid,179.52
+ORD01194,2025-09-22,C0112,P003,Usb-C Cable,Electronics,East,Retail,4,8.99,0.05,Paid,34.16
+ORD01195,2025-02-14,C0125,P005,Coffee Mug,Home & Kitchen,South,Retail,2,9.5,0.15,Paid,16.15
+ORD01196,2025-02-07,C0187,P007,Notebook,Stationery,North,Wholesale,2,3.5,0.1,Paid,6.3
+ORD01197,2025-11-04,C0008,P007,Notebook,Stationery,Unknown,Online,4,3.5,0.05,Paid,13.3
+ORD01198,2025-04-21,C0198,P004,Water Bottle,Home & Kitchen,East,Retail,1,14.0,0.1,Paid,12.6
+ORD01199,2025-07-24,C0182,P005,Coffee Mug,Home & Kitchen,East,Online,1,8.55,0.0,Paid,8.55
+ORD01200,2025-08-16,C0128,P008,Pen Set,Stationery,East,Wholesale,2,6.59,0.05,Paid,12.52

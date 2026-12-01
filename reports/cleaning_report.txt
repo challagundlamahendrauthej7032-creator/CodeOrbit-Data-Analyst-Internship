@@ -1,0 +1,22 @@
+
+DATA CLEANING REPORT
+====================
+
+Initial rows: 1215
+Missing values initially: 25
+Duplicate rows removed: 7
+Invalid rows removed: 8
+Final rows: 1200
+Missing values remaining: 0
+
+Cleaning operations:
+1. Removed duplicate records.
+2. Removed extra spaces from text columns.
+3. Standardized text formatting.
+4. Handled missing Customer_ID, Region and Product values.
+5. Converted date and numeric columns.
+6. Removed invalid dates, quantities, prices and discounts.
+7. Recalculated Sales values.
+8. Exported the cleaned dataset.
+
+Output file: outputs/cleaned_sales_data.csv
